@@ -3,7 +3,7 @@ export const siteConfig = {
   tagline: "Thoughtful mobile apps for everyday learning, focus, and play.",
   description:
     "Wishpool is an independent mobile app studio crafting clean, reliable apps for Android and iOS.",
-  url: "https://wishpool.pages.dev",
+  url: "https://wishpool-arcade.pages.dev",
   email: "wishpool.arcade@gmail.com",
   developerName: "Wishpool",
   stores: {
