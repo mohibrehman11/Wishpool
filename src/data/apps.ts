@@ -1,0 +1,494 @@
+export type AppCategory = "Education" | "Health & Fitness" | "Tools";
+
+export interface AppPlatformLink {
+  status: "live" | "coming-soon";
+  url?: string;
+  minOs?: string;
+}
+
+export interface AppScreenPreview {
+  title: string;
+  subtitle: string;
+  badge: string;
+  image?: string;
+}
+
+export interface AppFaqItem {
+  question: string;
+  answer: string;
+}
+
+export interface AppProduct {
+  slug: string;
+  packageId: string;
+  name: string;
+  tagline: string;
+  shortDescription: string;
+  description: string[];
+  category: AppCategory;
+  featured?: boolean;
+  version: string;
+  updatedDate: string;
+  downloads: string;
+  size: string;
+  rating?: string;
+  accentFrom: string;
+  accentTo: string;
+  accentSoft: string;
+  accentText: string;
+  iconKey: "level" | "book" | "scale" | "car";
+  iconImage?: string;
+  platforms: {
+    android: AppPlatformLink;
+    ios: AppPlatformLink;
+  };
+  highlights: {
+    label: string;
+    value: string;
+  }[];
+  features: {
+    title: string;
+    description: string;
+  }[];
+  previews: AppScreenPreview[];
+  disclaimer?: string;
+  faq: AppFaqItem[];
+}
+
+export const apps: AppProduct[] = [
+  {
+    slug: "bubble-level-3d",
+    packageId: "bubble.level.ruler.app",
+    name: "Bubble Level 3D - Spirit Level",
+    tagline:
+      "Precise digital spirit level, 3D bubble meter, angle finder, and pocket ruler.",
+    shortDescription:
+      "Measure horizontal and vertical surfaces accurately with 3D bubble & bull's-eye leveling, calibration, clinometer, and digital ruler.",
+    description: [
+      "Bubble Level 3D – Spirit Level is a precise digital level meter that helps you measure whether a surface is horizontal (level) or vertical (plumb). Use it as a bubble level, spirit level, clinometer, inclinometer, angle meter, protractor, tilt meter, or digital ruler — all in one simple tool.",
+      "Powered by your phone's accelerometer and gyroscope, it delivers reliable measurements for hanging pictures and shelves, leveling furniture, measuring roof angles, and everyday DIY, carpentry, masonry, and metalwork.",
+    ],
+    category: "Tools",
+    featured: true,
+    version: "5.0.0.1",
+    updatedDate: "Nov 27, 2026",
+    downloads: "100K+",
+    size: "11 MB",
+    rating: "3.7 ★ (639)",
+    accentFrom: "#ea580c",
+    accentTo: "#d97706",
+    accentSoft: "#fff7ed",
+    accentText: "#c2410c",
+    iconKey: "level",
+    iconImage: "/images/apps/bubble-level-3d/icon.webp",
+    platforms: {
+      android: {
+        status: "live",
+        url: "https://play.google.com/store/apps/details?id=bubble.level.ruler.app",
+        minOs: "Android 7.0+",
+      },
+      ios: {
+        status: "coming-soon",
+        minOs: "iOS 15.0+",
+      },
+    },
+    highlights: [
+      { label: "Downloads", value: "100K+" },
+      { label: "App Size", value: "11 MB" },
+      { label: "Rating", value: "3.7 ★" },
+    ],
+    features: [
+      {
+        title: "3D Bubble & Bull's-Eye Leveling",
+        description:
+          "Classic spirit level tubes alongside a circular bull's-eye bubble for accurate 2D surface leveling.",
+      },
+      {
+        title: "Angle Finder & Tilt Meter",
+        description:
+          "Works as a clinometer, inclinometer, and protractor for slopes, frames, and roof angles.",
+      },
+      {
+        title: "Built-In Calibration",
+        description:
+          "Fine-tune and calibrate to your specific device sensors for consistent, reliable precision.",
+      },
+      {
+        title: "Pocket Digital Ruler",
+        description:
+          "Take quick everyday measurements directly on your screen without carrying extra tools.",
+      },
+    ],
+    previews: [
+      {
+        title: "3D Spirit Level",
+        subtitle: "Horizontal and vertical digital bubble meter",
+        badge: "Level",
+        image: "/images/apps/bubble-level-3d/screen-1.webp",
+      },
+      {
+        title: "Bull's-Eye 2D Mode",
+        subtitle: "Circular bubble for flat surfaces and tables",
+        badge: "2D Mode",
+        image: "/images/apps/bubble-level-3d/screen-2.webp",
+      },
+      {
+        title: "Angle & Tilt Meter",
+        subtitle: "Precise angle readings for DIY & carpentry",
+        badge: "Angle",
+        image: "/images/apps/bubble-level-3d/screen-3.webp",
+      },
+      {
+        title: "Digital Ruler",
+        subtitle: "Quick on-screen measurements anytime",
+        badge: "Ruler",
+        image: "/images/apps/bubble-level-3d/screen-4.webp",
+      },
+    ],
+    faq: [
+      {
+        question: "How does Bubble Level 3D measure tilt and angles?",
+        answer:
+          "It uses your device's built-in accelerometer and gyroscope sensors, and includes a calibration option to fine-tune accuracy.",
+      },
+      {
+        question: "Does it require an internet connection?",
+        answer:
+          "No, all leveling, angle meter, and digital ruler features work completely offline.",
+      },
+      {
+        question: "Is an iOS version planned?",
+        answer:
+          "Yes, we are preparing our apps for the Apple App Store. Check back here for the iOS release link.",
+      },
+    ],
+  },
+  {
+    slug: "islam-basics",
+    packageId: "com.wishpool.islambasics",
+    name: "Islam Basics: Salah & Duas",
+    tagline:
+      "Your complete offline pocket guide to daily Salah, 6 Kalimas, 40 Rabbana Duas, and Masnoon supplications.",
+    shortDescription:
+      "Serene, 100% offline Islamic companion with step-by-step Salah, all 6 Kalimas, 40 Rabbana Duas, and crisp Arabic, Urdu & English text.",
+    description: [
+      "Islam Basics is a serene, easy-to-read Islamic companion crafted to help Muslims of all ages learn, revise, and practice essential daily prayers, Kalimas, and supplications — anytime, anywhere, even without internet.",
+      "Designed with a calm, eye-friendly dark reading interface and crisp Arabic, Urdu & English typography, every essential remembrance — from step-by-step Salah and Namaz-e-Janazah to Ayat al-Kursi and Dua Qunoot — is just one tap away.",
+    ],
+    category: "Education",
+    featured: true,
+    version: "1.0.20",
+    updatedDate: "Dec 1, 2026",
+    downloads: "1K+",
+    size: "25 MB",
+    accentFrom: "#047857",
+    accentTo: "#0f766e",
+    accentSoft: "#ecfdf5",
+    accentText: "#047857",
+    iconKey: "book",
+    iconImage: "/images/apps/islam-basics/icon.webp",
+    platforms: {
+      android: {
+        status: "live",
+        url: "https://play.google.com/store/apps/details?id=com.wishpool.islambasics",
+        minOs: "Android 7.0+",
+      },
+      ios: {
+        status: "coming-soon",
+        minOs: "iOS 15.0+",
+      },
+    },
+    highlights: [
+      { label: "Downloads", value: "1K+" },
+      { label: "Offline Mode", value: "100%" },
+      { label: "App Size", value: "25 MB" },
+    ],
+    features: [
+      {
+        title: "Step-by-Step Prayer (Salah)",
+        description:
+          "Follow every stage of daily prayer in clear sequence from Niyyah and Takbeer-e-Tahrima to Tashahhud, Durood-e-Ibrahim, and Tasleem.",
+      },
+      {
+        title: "All 6 Kalimas & 40 Rabbana Duas",
+        description:
+          "Authentic Arabic script, Urdu titles, and clear English translations for all Six Kalimas and 40 Quranic Rabbana supplications.",
+      },
+      {
+        title: "Masnoon Duas & Namaz-e-Janazah",
+        description:
+          "Daily supplications for eating, sleeping, Wudu, traveling, and mosque visits, plus a complete step-by-step Funeral Prayer guide.",
+      },
+      {
+        title: "Effortless Offline Reading",
+        description:
+          "Adjustable text size (A- / A+), bundled high-legibility Arabic & Urdu fonts, eye-friendly dark theme, and one-tap sharing.",
+      },
+    ],
+    previews: [
+      {
+        title: "Step-by-Step Salah",
+        subtitle: "Clear prayer stages with Arabic & translation",
+        badge: "Salah",
+        image: "/images/apps/islam-basics/screen-1.webp",
+      },
+      {
+        title: "All 6 Kalimas",
+        subtitle: "Authentic Arabic script with Urdu & English",
+        badge: "Kalimas",
+        image: "/images/apps/islam-basics/screen-2.webp",
+      },
+      {
+        title: "40 Rabbana Duas",
+        subtitle: "Timeless Quranic supplications for daily reading",
+        badge: "Duas",
+        image: "/images/apps/islam-basics/screen-3.webp",
+      },
+      {
+        title: "Islamic Essentials",
+        subtitle: "Ayat al-Kursi, Dua Qunoot & Namaz-e-Janazah",
+        badge: "Essentials",
+        image: "/images/apps/islam-basics/screen-4.webp",
+      },
+    ],
+    faq: [
+      {
+        question: "Does Islam Basics work completely offline?",
+        answer:
+          "Yes. All prayers, Kalimas, Rabbana Duas, and Masnoon supplications are available 100% offline with bundled Arabic and Urdu fonts.",
+      },
+      {
+        question: "Can I adjust the Arabic and English font size?",
+        answer:
+          "Yes, built-in A- and A+ controls let you comfortably zoom text while reading.",
+      },
+      {
+        question: "When will Islam Basics launch on iOS?",
+        answer:
+          "The iOS version is planned for the Apple App Store and will be linked here once live.",
+      },
+    ],
+  },
+  {
+    slug: "bmi-calculator",
+    packageId: "com.wishpool.bmi_calculator",
+    name: "BMI Calculator - Weight Track",
+    tagline:
+      "Instant BMI calculation, healthy weight range guidance, and local progress history.",
+    shortDescription:
+      "Track your Body Mass Index in seconds with Metric & Imperial units, a visual BMI gauge, and a private on-device trend chart.",
+    description: [
+      "Track your Body Mass Index (BMI) in seconds with a clean, modern dark interface designed for fast daily check-ins. Switch effortlessly between Metric (cm, kg) and Imperial (ft/in, lbs) with live conversion.",
+      "See where your score falls on a color-coded BMI gauge, view your estimated healthy weight range, and track progress over time with an automatic dated history log and trend sparkline — stored privately on your device with no account required.",
+    ],
+    category: "Health & Fitness",
+    featured: true,
+    version: "1.0.4",
+    updatedDate: "Nov 26, 2026",
+    downloads: "100+",
+    size: "21 MB",
+    accentFrom: "#0284c7",
+    accentTo: "#2563eb",
+    accentSoft: "#eff6ff",
+    accentText: "#1d4ed8",
+    iconKey: "scale",
+    iconImage: "/images/apps/bmi-calculator/icon.webp",
+    platforms: {
+      android: {
+        status: "live",
+        url: "https://play.google.com/store/apps/details?id=com.wishpool.bmi_calculator",
+        minOs: "Android 7.0+",
+      },
+      ios: {
+        status: "coming-soon",
+        minOs: "iOS 15.0+",
+      },
+    },
+    highlights: [
+      { label: "Units", value: "Metric / Imp" },
+      { label: "Account", value: "Not Needed" },
+      { label: "App Size", value: "21 MB" },
+    ],
+    features: [
+      {
+        title: "Instant BMI & Healthy Range",
+        description:
+          "Get immediate BMI scores with gender-aware reference categories and estimated healthy weight range guidance.",
+      },
+      {
+        title: "Metric & Imperial Toggle",
+        description:
+          "Switch between cm/kg and ft·in/lbs in one tap with live conversion, smooth sliders, and direct numeric input.",
+      },
+      {
+        title: "Dated History & Trend Chart",
+        description:
+          "Every calculation saves automatically on-device with date, time, a BMI trend sparkline, and quick undo delete.",
+      },
+      {
+        title: "Offline-First Privacy",
+        description:
+          "No sign-up or cloud account needed — your BMI history stays privately on your device with one-tap summary sharing.",
+      },
+    ],
+    previews: [
+      {
+        title: "Fast BMI Input",
+        subtitle: "Smooth sliders and Metric / Imperial toggle",
+        badge: "Calculate",
+        image: "/images/apps/bmi-calculator/screen-1.webp",
+      },
+      {
+        title: "Visual BMI Gauge",
+        subtitle: "Color-coded categories & healthy weight range",
+        badge: "Results",
+        image: "/images/apps/bmi-calculator/screen-2.webp",
+      },
+      {
+        title: "History & Trends",
+        subtitle: "Dated check-ins with sparkline trend chart",
+        badge: "History",
+        image: "/images/apps/bmi-calculator/screen-3.webp",
+      },
+      {
+        title: "Reference Chart",
+        subtitle: "Quick overview of BMI category ranges",
+        badge: "Reference",
+        image: "/images/apps/bmi-calculator/screen-4.webp",
+      },
+    ],
+    disclaimer:
+      "BMI is a general informational screening estimate and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare provider regarding personal health or weight goals.",
+    faq: [
+      {
+        question: "Do I need an account to save my BMI history?",
+        answer:
+          "No. Your calculation history is saved locally on your device automatically, with no sign-up required.",
+      },
+      {
+        question: "Does it support both Metric and Imperial units?",
+        answer:
+          "Yes, you can toggle between Metric (cm, kg) and Imperial (ft/in, lbs) at any time with automatic conversion.",
+      },
+    ],
+  },
+  {
+    slug: "driving-theory-test-practise",
+    packageId: "uk.dvla.driving.theorytest",
+    name: "Driving Theory Test Practise",
+    tagline:
+      "Prepare for the UK Driving Theory Test with practice questions, mock exams, hazard clips, and road signs.",
+    shortDescription:
+      "Independent UK Driving Theory Test study app featuring practice questions, timed mock exams, hazard perception clips, and road signs.",
+    description: [
+      "The Driving Theory Test Practise app helps learner drivers prepare for the UK Driving Theory Test using structured practice questions, realistic mock exams, hazard perception clips, and road signs reference materials.",
+      "Built for straightforward revision on the go, every practice question is carefully reviewed by our team and inspired by publicly available UK driving theory materials.",
+    ],
+    category: "Education",
+    featured: true,
+    version: "2.0.1",
+    updatedDate: "Dec 1, 2026",
+    downloads: "10+",
+    size: "23 MB",
+    accentFrom: "#4f46e5",
+    accentTo: "#2563eb",
+    accentSoft: "#eef2ff",
+    accentText: "#4338ca",
+    iconKey: "car",
+    iconImage: "/images/apps/driving-theory-test-practise/icon.webp",
+    platforms: {
+      android: {
+        status: "live",
+        url: "https://play.google.com/store/apps/details?id=uk.dvla.driving.theorytest",
+        minOs: "Android 7.0+",
+      },
+      ios: {
+        status: "coming-soon",
+        minOs: "iOS 15.0+",
+      },
+    },
+    highlights: [
+      { label: "Mock Exams", value: "Included" },
+      { label: "Hazard Clips", value: "Included" },
+      { label: "App Size", value: "23 MB" },
+    ],
+    features: [
+      {
+        title: "Practice Questions",
+        description:
+          "Revise essential UK driving theory topics with team-reviewed questions inspired by publicly available materials.",
+      },
+      {
+        title: "Mock Exams",
+        description:
+          "Test your readiness under exam-style conditions before booking or sitting your real test.",
+      },
+      {
+        title: "Hazard Perception Clips",
+        description:
+          "Practice spotting developing hazards early to build confidence for the hazard perception section.",
+      },
+      {
+        title: "UK Road Signs",
+        description:
+          "Quickly review and memorize essential UK road signs and Highway Code meanings.",
+      },
+    ],
+    previews: [
+      {
+        title: "Theory Practice",
+        subtitle: "Topic-based UK driving theory questions",
+        badge: "Practice",
+        image: "/images/apps/driving-theory-test-practise/screen-1.webp",
+      },
+      {
+        title: "Mock Exams",
+        subtitle: "Simulate real test conditions",
+        badge: "Mock Test",
+        image: "/images/apps/driving-theory-test-practise/screen-2.webp",
+      },
+      {
+        title: "Hazard Perception",
+        subtitle: "Build awareness with hazard clips",
+        badge: "Hazards",
+        image: "/images/apps/driving-theory-test-practise/screen-3.webp",
+      },
+      {
+        title: "Road Signs",
+        subtitle: "Essential UK road sign reference",
+        badge: "Signs",
+        image: "/images/apps/driving-theory-test-practise/screen-4.webp",
+      },
+    ],
+    disclaimer:
+      "This app is an independent preparation tool and is not affiliated with, endorsed by, or connected to the Driver and Vehicle Standards Agency (DVSA) or any other UK government agency. Practice materials are inspired by publicly available DVSA information (gov.uk/theory-test) and do not represent official DVSA content.",
+    faq: [
+      {
+        question: "Is this app officially affiliated with the DVSA?",
+        answer:
+          "No. It is an independent preparation tool inspired by publicly available DVSA information and is not affiliated with or endorsed by the DVSA or any UK government agency.",
+      },
+      {
+        question: "What study modes are included?",
+        answer:
+          "The app includes practice questions, mock exams, hazard perception clips, and UK road signs.",
+      },
+      {
+        question: "Will an iOS version be released?",
+        answer:
+          "Yes, an iOS release for the Apple App Store is planned and will be added here once available.",
+      },
+    ],
+  },
+];
+
+export const appCategories: ("All" | AppCategory)[] = [
+  "All",
+  "Tools",
+  "Education",
+  "Health & Fitness",
+];
+
+export function getAppBySlug(slug: string): AppProduct | undefined {
+  return apps.find((app) => app.slug === slug);
+}
