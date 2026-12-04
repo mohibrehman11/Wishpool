@@ -1,4 +1,4 @@
-import { BookOpen, Car, Compass, Scale } from "lucide-react";
+import { BookOpen, Car, Compass, Palette, Scale } from "lucide-react";
 import type { AppProduct } from "@/data/apps";
 
 interface AppIconProps {
@@ -36,6 +36,8 @@ export function AppIcon({ app, size = "md" }: AppIconProps) {
       ? BookOpen
       : app.iconKey === "scale"
       ? Scale
+      : app.iconKey === "palette"
+      ? Palette
       : Compass;
 
   return (

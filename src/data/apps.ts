@@ -1,4 +1,4 @@
-export type AppCategory = "Education" | "Health & Fitness" | "Tools";
+export type AppCategory = "Education" | "Health & Fitness" | "Photography" | "Tools";
 
 export interface AppPlatformLink {
   status: "live" | "coming-soon";
@@ -36,7 +36,7 @@ export interface AppProduct {
   accentTo: string;
   accentSoft: string;
   accentText: string;
-  iconKey: "level" | "book" | "scale" | "car";
+  iconKey: "level" | "book" | "scale" | "car" | "palette";
   iconImage?: string;
   platforms: {
     android: AppPlatformLink;
@@ -480,10 +480,117 @@ export const apps: AppProduct[] = [
       },
     ],
   },
+  {
+    slug: "pencil-sketch",
+    packageId: "com.artify.pencil.sketch.drawing",
+    name: "Pencil Sketch: Photo Drawing",
+    tagline:
+      "Turn photos into pencil sketches, color art pages & draw freehand in seconds!",
+    shortDescription:
+      "Artistic photo-to-sketch editor with 10 sketch styles, animated hand-drawing reveal, coloring book, and freehand trace studio — 100% on-device.",
+    description: [
+      "Turn any photo into a stunning hand-drawn pencil sketch in one tap. Pencil Sketch: Photo Drawing combines an artistic photo-to-sketch editor, an interactive coloring book, and a freehand drawing & trace studio in one fast, lightweight app.",
+      "Watch a realistic animated sketching hand draw your portrait, landscape, or pet right on screen — then customize paper textures, sketch strength, color tints, and crop ratios before saving to your gallery or sharing. All photo processing runs 100% locally on your device so your photos stay private.",
+    ],
+    category: "Photography",
+    featured: true,
+    version: "1.0.0",
+    updatedDate: "Dec 4, 2026",
+    downloads: "New",
+    size: "Lightweight",
+    accentFrom: "#e11d48",
+    accentTo: "#f97316",
+    accentSoft: "#fff1f2",
+    accentText: "#be123c",
+    iconKey: "palette",
+    iconImage: "/images/apps/pencil-sketch/icon.jpg",
+    platforms: {
+      android: {
+        status: "live",
+        url: "https://play.google.com/store/apps/details?id=com.artify.pencil.sketch.drawing",
+        minOs: "Android 7.0+",
+      },
+      ios: {
+        status: "coming-soon",
+        minOs: "iOS 15.0+",
+      },
+    },
+    highlights: [
+      { label: "Sketch Styles", value: "10 Styles" },
+      { label: "Coloring Pages", value: "8 Built-in" },
+      { label: "Processing", value: "On-Device" },
+    ],
+    features: [
+      {
+        title: "10 Artistic Sketch Styles & Live Reveal",
+        description:
+          "Choose from Pencil Sketch, Color Pencil, Soft Sketch, Charcoal, Comic Art, Ink Line, Sepia, Oil Paint, and more — with an animated hand-drawing reveal and before/after split slider.",
+      },
+      {
+        title: "Paper Textures, Tinting & Smart Crop",
+        description:
+          "Adjust sketch intensity (0%–100%), apply Sketchbook, Vintage Kraft, or Notebook Grid textures, add custom RGB color tints, and crop, rotate, or flip with preset ratios.",
+      },
+      {
+        title: "Interactive Coloring Book",
+        description:
+          "Color 8 crisp built-in art pages using tap-to-fill or brush tools while keeping black outlines sharp on top, complete with custom RGB colors and Undo/Redo.",
+      },
+      {
+        title: "Freehand Drawing & Trace Mode",
+        description:
+          "Sketch freely with Pen, Marker, and Eraser tools, or load any photo as a translucent underlay to practice tracing by hand — 100% offline and private.",
+      },
+    ],
+    previews: [
+      {
+        title: "Photo to Pencil Sketch",
+        subtitle: "One-tap hand-drawn sketch conversion",
+        badge: "Sketch",
+        image: "/images/apps/pencil-sketch/screen-1.jpg",
+      },
+      {
+        title: "Before & After Compare",
+        subtitle: "Interactive split slider to compare results",
+        badge: "Compare",
+        image: "/images/apps/pencil-sketch/screen-2.jpg",
+      },
+      {
+        title: "10 Artistic Styles",
+        subtitle: "Color pencil, charcoal, comic, ink & oil paint",
+        badge: "Styles",
+        image: "/images/apps/pencil-sketch/screen-3.jpg",
+      },
+      {
+        title: "Coloring Book Studio",
+        subtitle: "Built-in art pages with tap-to-fill & brush tools",
+        badge: "Coloring",
+        image: "/images/apps/pencil-sketch/screen-4.jpg",
+      },
+    ],
+    faq: [
+      {
+        question: "Are my photos uploaded to a server for sketch conversion?",
+        answer:
+          "No. All photo-to-sketch processing runs 100% locally on your device, so your photos never leave your phone.",
+      },
+      {
+        question: "What creative modes are included?",
+        answer:
+          "Pencil Sketch: Photo Drawing includes a Photo-to-Sketch studio with 10 styles, an 8-page Coloring Book, and a Freehand Drawing & Trace studio.",
+      },
+      {
+        question: "Will an iOS version be available?",
+        answer:
+          "Yes, an iOS release for the Apple App Store is planned and will be linked here once live.",
+      },
+    ],
+  },
 ];
 
 export const appCategories: ("All" | AppCategory)[] = [
   "All",
+  "Photography",
   "Tools",
   "Education",
   "Health & Fitness",
