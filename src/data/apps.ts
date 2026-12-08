@@ -1,4 +1,9 @@
-export type AppCategory = "Education" | "Health & Fitness" | "Photography" | "Tools";
+export type AppCategory =
+  | "Education"
+  | "Health & Fitness"
+  | "Lifestyle"
+  | "Photography"
+  | "Tools";
 
 export interface AppPlatformLink {
   status: "live" | "coming-soon";
@@ -36,7 +41,7 @@ export interface AppProduct {
   accentTo: string;
   accentSoft: string;
   accentText: string;
-  iconKey: "level" | "book" | "scale" | "car" | "palette" | "hardhat";
+  iconKey: "level" | "book" | "scale" | "car" | "palette" | "hardhat" | "moon";
   iconImage?: string;
   platforms: {
     android: AppPlatformLink;
@@ -692,10 +697,112 @@ export const apps: AppProduct[] = [
       },
     ],
   },
+  {
+    slug: "salahway-prayer-times",
+    packageId: "com.salahway.prayertimes",
+    name: "SalahWay: Prayer Time & Quran",
+    tagline:
+      "Offline Islamic prayer times, Qibla compass, Quran, Adhan alerts & daily Azkar.",
+    shortDescription:
+      "Clean, offline-first Islamic prayer times & Muslim companion app with 17 calculation methods, full Quran, live Qibla compass, and private Salah tracker — ad-free.",
+    description: [
+      "SalahWay is a clean, offline-first Islamic prayer times and Muslim companion app built for daily worship — with zero accounts, zero tracking, and no ads. Stay connected to your five daily prayers with accurate astronomical calculations across 17 global calculation methods, customizable Adhan alerts, and daily, monthly, and annual timetables.",
+      "Everything you need is in one peaceful app: the complete 114-Surah Quran Kareem with 8 offline translations and 9 reciters, a live astronomical Qibla compass, a private on-device Salah tracker, Morning & Evening Azkar, 40 Rabbana Duas, 99 Names of Allah, Hijri Calendar, Zakat Calculator, and Nearby Mosque Finder — supporting 8 languages with Light & Dark themes.",
+    ],
+    category: "Lifestyle",
+    featured: true,
+    version: "1.0.0",
+    updatedDate: "Dec 8, 2026",
+    downloads: "New",
+    size: "Offline-First",
+    accentFrom: "#065f46",
+    accentTo: "#0d9488",
+    accentSoft: "#ecfdf5",
+    accentText: "#065f46",
+    iconKey: "moon",
+    platforms: {
+      android: {
+        status: "live",
+        url: "https://play.google.com/store/apps/details?id=com.salahway.prayertimes",
+        minOs: "Android 7.0+",
+      },
+      ios: {
+        status: "coming-soon",
+        minOs: "iOS 15.0+",
+      },
+    },
+    highlights: [
+      { label: "Calc Methods", value: "17 Global" },
+      { label: "Quran", value: "114 Surahs" },
+      { label: "Privacy", value: "Ad-Free" },
+    ],
+    features: [
+      {
+        title: "Accurate Offline Prayer Times & Alerts",
+        description:
+          "17 trusted calculation methods (MWL, ISNA, Umm al-Qura, Karachi, Diyanet & more), Shafi/Hanafi Asr settings, manual offsets, 100+ cities, and customizable Adhan chimes & early reminders.",
+      },
+      {
+        title: "Offline Quran Kareem & Audio",
+        description:
+          "Complete 114 Surahs and 30 Juz in verified Uthmani script with 8 offline translations, verse search, bookmarks, Sajdah markers, and on-demand Ayah audio across 9 reciters.",
+      },
+      {
+        title: "Live Qibla Compass & Private Salah Tracker",
+        description:
+          "Astronomical bearing toward the Kaaba with live compass alignment, plus a private on-device Salah tracker with 5/5 streaks, 7-day & 30-day stats, and monthly calendar history.",
+      },
+      {
+        title: "Daily Azkar, 99 Names & Essential Tools",
+        description:
+          "Morning/Evening & After-Salah Azkar, 40 Rabbana Duas, digital Tasbeeh, 99 Names of Allah, Hijri Calendar, Zakat Calculator, and Nearby Mosque Finder in 8 languages.",
+      },
+    ],
+    previews: [
+      {
+        title: "Prayer Times & Timetable",
+        subtitle: "17 global methods, live countdown & monthly schedules",
+        badge: "Prayer Times",
+      },
+      {
+        title: "Quran Kareem",
+        subtitle: "114 Surahs offline, 8 translations & 9 reciters",
+        badge: "Quran",
+      },
+      {
+        title: "Live Qibla Compass",
+        subtitle: "Accurate Kaaba bearing with live compass alignment",
+        badge: "Qibla",
+      },
+      {
+        title: "Azkar & Salah Tracker",
+        subtitle: "Private prayer streaks, 40 Rabbana Duas & Tasbeeh",
+        badge: "Companion",
+      },
+    ],
+    faq: [
+      {
+        question: "Does SalahWay work offline and without an account?",
+        answer:
+          "Yes. Prayer times, Quran text and translations, Qibla, Azkar, Hijri Calendar, and your Salah tracker all work 100% offline with no login required.",
+      },
+      {
+        question: "Does SalahWay show ads or track my data?",
+        answer:
+          "No. The app is ad-free and account-free — all tracker logs, bookmarks, favourites, and Tasbeeh counts stay privately on your device.",
+      },
+      {
+        question: "Which languages are supported?",
+        answer:
+          "SalahWay supports 8 languages with full RTL and LTR layouts: English, Arabic, Urdu, Persian, Turkish, Bengali, Indonesian, and Hindi.",
+      },
+    ],
+  },
 ];
 
 export const appCategories: ("All" | AppCategory)[] = [
   "All",
+  "Lifestyle",
   "Photography",
   "Tools",
   "Education",
