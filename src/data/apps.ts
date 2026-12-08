@@ -36,7 +36,7 @@ export interface AppProduct {
   accentTo: string;
   accentSoft: string;
   accentText: string;
-  iconKey: "level" | "book" | "scale" | "car" | "palette";
+  iconKey: "level" | "book" | "scale" | "car" | "palette" | "hardhat";
   iconImage?: string;
   platforms: {
     android: AppPlatformLink;
@@ -583,6 +583,112 @@ export const apps: AppProduct[] = [
         question: "Will an iOS version be available?",
         answer:
           "Yes, an iOS release for the Apple App Store is planned and will be linked here once live.",
+      },
+    ],
+  },
+  {
+    slug: "primebuild-construction-calc",
+    packageId: "com.primebuild.constructioncalculator",
+    name: "PrimeBuild: Construction Calc",
+    tagline:
+      "22 offline construction & civil calculators: concrete, brick, rebar, roof & EMI.",
+    shortDescription:
+      "Offline-first construction, civil engineering, and material estimation suite with 22 calculators, live blueprint schematics, and unit converter.",
+    description: [
+      "PrimeBuild: Construction Calc is an offline-first construction, civil engineering, and material estimation suite built for contractors, engineers, builders, and DIYers. Estimate concrete slabs, bricks, rebar, plaster, paint, roof pitch, earthwork, tanks, and construction budgets in seconds.",
+      "Every calculator supports instant Metric (m / mm) and Imperial (ft / in) switching and pairs your inputs with custom live vector blueprint schematics — all 100% offline with zero external permissions or network calls required.",
+    ],
+    category: "Tools",
+    featured: true,
+    version: "1.0.0",
+    updatedDate: "Dec 8, 2026",
+    downloads: "New",
+    size: "Lightweight",
+    accentFrom: "#d97706",
+    accentTo: "#b45309",
+    accentSoft: "#fffbeb",
+    accentText: "#b45309",
+    iconKey: "hardhat",
+    iconImage: "/images/apps/primebuild/icon.jpg",
+    platforms: {
+      android: {
+        status: "live",
+        url: "https://play.google.com/store/apps/details?id=com.primebuild.constructioncalculator",
+        minOs: "Android 7.0+",
+      },
+      ios: {
+        status: "coming-soon",
+        minOs: "iOS 15.0+",
+      },
+    },
+    highlights: [
+      { label: "Calculators", value: "22 Tools" },
+      { label: "Units", value: "Metric / Imp" },
+      { label: "Offline Mode", value: "100%" },
+    ],
+    features: [
+      {
+        title: "22 Calculators Across 8 Categories",
+        description:
+          "Covers Concrete & Mix, Masonry & Walls, Finishing & Paint, Steel & Rebar, Structure & Roof, Earthwork & Site, Area & Tanks, and Budget & Finance (including EMI).",
+      },
+      {
+        title: "Live Blueprint Schematics",
+        description:
+          "Custom vector drafting diagrams for slabs, columns, walls, stairs, roofs, beams, trenches, and tanks update cleanly alongside your dimensions.",
+      },
+      {
+        title: "Instant Metric & Imperial Switching",
+        description:
+          "Toggle seamlessly between Metric (m / mm) and Imperial (ft / in) across every calculator without re-entering your project workflow.",
+      },
+      {
+        title: "6-Category Unit Converter & Offline Privacy",
+        description:
+          "Built-in converter for Length, Area, Volume, Weight, Pressure, and Temperature with quick presets and tap-to-copy equivalents — 100% offline and private.",
+      },
+    ],
+    previews: [
+      {
+        title: "22 Construction Calculators",
+        subtitle: "8 organized engineering & estimation categories",
+        badge: "Dashboard",
+        image: "/images/apps/primebuild/screen-1.jpg",
+      },
+      {
+        title: "Concrete Slab & Mix",
+        subtitle: "Instant volume, cement, sand & aggregate estimates",
+        badge: "Concrete",
+        image: "/images/apps/primebuild/screen-2.jpg",
+      },
+      {
+        title: "Roof Pitch & Blueprints",
+        subtitle: "Live vector drafting diagrams for site accuracy",
+        badge: "Schematics",
+        image: "/images/apps/primebuild/screen-3.jpg",
+      },
+      {
+        title: "6-Category Unit Converter",
+        subtitle: "Length, area, volume, weight, pressure & temp",
+        badge: "Converter",
+        image: "/images/apps/primebuild/screen-4.jpg",
+      },
+    ],
+    faq: [
+      {
+        question: "Does PrimeBuild work offline on job sites?",
+        answer:
+          "Yes. All 22 construction calculators, blueprint diagrams, and the 6-category unit converter work 100% offline with zero network calls required.",
+      },
+      {
+        question: "Does it support both Metric and Imperial measurements?",
+        answer:
+          "Yes, you can switch instantly between Metric (m / mm) and Imperial (ft / in) across every calculator in the app.",
+      },
+      {
+        question: "Will an iOS version be released?",
+        answer:
+          "Yes, an iOS release for the Apple App Store is planned and will be linked here once available.",
       },
     ],
   },
