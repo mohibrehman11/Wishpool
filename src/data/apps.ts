@@ -41,7 +41,7 @@ export interface AppProduct {
   accentTo: string;
   accentSoft: string;
   accentText: string;
-  iconKey: "level" | "book" | "scale" | "car" | "palette" | "hardhat" | "moon";
+  iconKey: "level" | "book" | "scale" | "car" | "palette" | "hardhat" | "moon" | "video";
   iconImage?: string;
   platforms: {
     android: AppPlatformLink;
@@ -795,6 +795,108 @@ export const apps: AppProduct[] = [
         question: "Which languages are supported?",
         answer:
           "SalahWay supports 8 languages with full RTL and LTR layouts: English, Arabic, Urdu, Persian, Turkish, Bengali, Indonesian, and Hindi.",
+      },
+    ],
+  },
+  {
+    slug: "onetake-cam",
+    packageId: "com.onetake.cam",
+    name: "OneTake Cam",
+    tagline:
+      "Pause, resume, mute audio segments & switch front/rear cameras in one continuous video.",
+    shortDescription:
+      "Record multi-segment videos seamlessly without editing — pause, resume, flip cameras mid-take, mute audio ranges, and export in one tap.",
+    description: [
+      "OneTake Cam lets you pause, resume, mute specific audio segments, and switch seamlessly between your front and rear cameras while recording into one continuous video — no timeline editor required.",
+      "Built with hardware-accelerated native video stitching (Media3 Transformer on Android and AVFoundation on iOS), OneTake Cam keeps your multi-clip drafts organized on-device so you can review segments, choose video quality, save straight to your gallery, and share instantly.",
+    ],
+    category: "Photography",
+    featured: true,
+    version: "1.0.0",
+    updatedDate: "Dec 12, 2026",
+    downloads: "New",
+    size: "Lightweight",
+    accentFrom: "#dc2626",
+    accentTo: "#e11d48",
+    accentSoft: "#fef2f2",
+    accentText: "#b91c1c",
+    iconKey: "video",
+    iconImage: "/images/apps/onetake-cam/icon.jpg",
+    platforms: {
+      android: {
+        status: "live",
+        url: "https://play.google.com/store/apps/details?id=com.onetake.cam",
+        minOs: "Android 7.0+",
+      },
+      ios: {
+        status: "coming-soon",
+        minOs: "iOS 15.0+",
+      },
+    },
+    highlights: [
+      { label: "Camera Flip", value: "Mid-Take" },
+      { label: "Audio Mute", value: "Per-Range" },
+      { label: "Stitching", value: "Native HW" },
+    ],
+    features: [
+      {
+        title: "Seamless Pause, Resume & Camera Switch",
+        description:
+          "Pause and resume recording at any moment, and switch effortlessly between front and rear cameras while keeping everything in one continuous video.",
+      },
+      {
+        title: "Selective Audio Muting",
+        description:
+          "Mute specific audio ranges or background noise moments cleanly without cutting or re-shooting your video clips.",
+      },
+      {
+        title: "Hardware-Accelerated Native Export",
+        description:
+          "Powered by native Media3 Transformer on Android and AVFoundation on iOS for fast, smooth video merging at your chosen quality.",
+      },
+      {
+        title: "Multi-Clip Drafts & Instant Sharing",
+        description:
+          "Automatically saves drafts locally so you can preview segments, export straight to your phone gallery, and share anywhere in one tap.",
+      },
+    ],
+    previews: [
+      {
+        title: "Pause & Resume",
+        subtitle: "Record multiple scenes into one seamless take",
+        badge: "Record",
+      },
+      {
+        title: "Front & Rear Flip",
+        subtitle: "Switch cameras mid-video without stopping",
+        badge: "Dual Cam",
+      },
+      {
+        title: "Mute Audio Ranges",
+        subtitle: "Silence unwanted audio segments cleanly",
+        badge: "Audio",
+      },
+      {
+        title: "Fast Native Export",
+        subtitle: "Hardware-accelerated stitching & gallery save",
+        badge: "Export",
+      },
+    ],
+    faq: [
+      {
+        question: "Can I switch between front and rear cameras while recording?",
+        answer:
+          "Yes. OneTake Cam lets you pause, flip between front and rear lenses, and resume — then merges every segment seamlessly into a single video file.",
+      },
+      {
+        question: "Are my video drafts stored privately on my device?",
+        answer:
+          "Yes. All drafts and video processing happen locally on your device using native hardware acceleration.",
+      },
+      {
+        question: "Will OneTake Cam be available on iOS?",
+        answer:
+          "Yes! OneTake Cam is already built with native iOS AVFoundation support and will be linked here once live on the Apple App Store.",
       },
     ],
   },
