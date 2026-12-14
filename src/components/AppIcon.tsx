@@ -1,4 +1,4 @@
-import { BookOpen, Car, Compass, HardHat, Moon, Palette, Scale, Video } from "lucide-react";
+import { BookOpen, Car, Compass, HardHat, Moon, Palette, Scale, Scissors, Video } from "lucide-react";
 import type { AppProduct } from "@/data/apps";
 
 interface AppIconProps {
@@ -44,6 +44,8 @@ export function AppIcon({ app, size = "md" }: AppIconProps) {
       ? Moon
       : app.iconKey === "video"
       ? Video
+      : app.iconKey === "scissors"
+      ? Scissors
       : Compass;
 
   return (

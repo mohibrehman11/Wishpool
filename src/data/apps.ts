@@ -41,7 +41,16 @@ export interface AppProduct {
   accentTo: string;
   accentSoft: string;
   accentText: string;
-  iconKey: "level" | "book" | "scale" | "car" | "palette" | "hardhat" | "moon" | "video";
+  iconKey:
+    | "level"
+    | "book"
+    | "scale"
+    | "car"
+    | "palette"
+    | "hardhat"
+    | "moon"
+    | "video"
+    | "scissors";
   iconImage?: string;
   platforms: {
     android: AppPlatformLink;
@@ -897,6 +906,108 @@ export const apps: AppProduct[] = [
         question: "Will OneTake Cam be available on iOS?",
         answer:
           "Yes! OneTake Cam is already built with native iOS AVFoundation support and will be linked here once live on the Apple App Store.",
+      },
+    ],
+  },
+  {
+    slug: "bg-eraser-cutout",
+    packageId: "app.bgeraser.cutout",
+    name: "BG Eraser & Cutout",
+    tagline:
+      "Remove photo backgrounds on-device with AI cutout, precision brushes & 512px PNG stickers.",
+    shortDescription:
+      "Erase backgrounds cleanly, isolate subjects in seconds, and export crisp transparent PNGs or 512×512 stickers — 100% processed on-device.",
+    description: [
+      "BG Eraser & Cutout pairs on-device AI subject detection with precision manual masking tools and a high-speed native C++20 pixel engine so your photos stay sharp, smooth, and completely private on your phone.",
+      "Isolate people, pets, products, and objects in one tap, refine edges with Feather, Edge Shift, sticker outlines, and drop shadows, or place subjects onto solid colors, gradients, blurred scenes, or custom gallery backdrops before exporting as lossless PNG, WebP, JPEG, or 512×512 stickers.",
+    ],
+    category: "Photography",
+    featured: true,
+    version: "1.0.0",
+    updatedDate: "Dec 14, 2026",
+    downloads: "New",
+    size: "On-Device",
+    accentFrom: "#7c3aed",
+    accentTo: "#2563eb",
+    accentSoft: "#f5f3ff",
+    accentText: "#6d28d9",
+    iconKey: "scissors",
+    iconImage: "/images/apps/bg-eraser-cutout/icon.jpg",
+    platforms: {
+      android: {
+        status: "live",
+        url: "https://play.google.com/store/apps/details?id=app.bgeraser.cutout",
+        minOs: "Android 8.0+",
+      },
+      ios: {
+        status: "coming-soon",
+        minOs: "iOS 15.0+",
+      },
+    },
+    highlights: [
+      { label: "AI Cutout", value: "1-Tap" },
+      { label: "Zoom & Loupe", value: "Up to 12×" },
+      { label: "Privacy", value: "On-Device" },
+    ],
+    features: [
+      {
+        title: "1-Tap AI Cutout, Magic Wand & Lasso",
+        description:
+          "Separate people, pets, and products automatically with on-device subject segmentation, plus Smart Magic Wand, freehand Lasso, and 7 Shape Crop templates.",
+      },
+      {
+        title: "Precision Erase & Restore Brushes",
+        description:
+          "Refine fine details with adjustable brush size and hardness, thumb-offset cursor, floating magnifying loupe, and smooth zoom up to 12×.",
+      },
+      {
+        title: "Edge Refine, Outlines & Studio Backdrops",
+        description:
+          "Smooth edges with Feather, Edge Shift, and color decontamination, add crisp sticker borders and drop shadows, or swap in gradients, blur, or custom photos.",
+      },
+      {
+        title: "Lossless PNG, WebP & 512px Stickers",
+        description:
+          "Export at Original resolution, HD (2048px), or 512×512 sticker sizing with full alpha transparency — non-destructive, account-free, and 100% private.",
+      },
+    ],
+    previews: [
+      {
+        title: "1-Tap AI Cutout",
+        subtitle: "Isolate people, pets & products cleanly on-device",
+        badge: "AI Cutout",
+      },
+      {
+        title: "Pixel-Level Control",
+        subtitle: "Erase & restore brushes with 12× zoom & loupe",
+        badge: "Precision",
+      },
+      {
+        title: "Refine & Sticker Borders",
+        subtitle: "Feather edges, crisp outlines & soft drop shadows",
+        badge: "Refine",
+      },
+      {
+        title: "PNG, WebP & 512px Stickers",
+        subtitle: "Full-res transparent exports saved locally",
+        badge: "Export",
+      },
+    ],
+    faq: [
+      {
+        question: "Are my photos uploaded to a cloud server?",
+        answer:
+          "No. AI subject detection and pixel-level background removal run 100% locally on your device — no user accounts and no photo uploads.",
+      },
+      {
+        question: "What export formats and sizes are supported?",
+        answer:
+          "You can export lossless PNG (with alpha), compact WebP (with alpha), or JPEG at Original dimensions, HD (2048px), or 512×512 sticker size.",
+      },
+      {
+        question: "Does it overwrite my original gallery photos?",
+        answer:
+          "No. Editing is non-destructive and exports save into Pictures/BG Eraser Cutout while preserving your original images.",
       },
     ],
   },
