@@ -7,7 +7,11 @@ export const siteConfig = {
   email: "wishpool.arcade@gmail.com",
   developerName: "Wishpool",
   stores: {
-    googlePlayDeveloperUrl: "https://play.google.com/store/apps/developer?id=Wishpool",
+    googlePlayDeveloperUrl:
+      "https://play.google.com/store/apps/dev?id=7195059656867529906",
     appStoreDeveloperUrl: "", // Add your Apple App Store developer URL once live
+  },
+  social: {
+    facebook: "https://www.facebook.com/profile.php?id=61597563839884",
   },
 };

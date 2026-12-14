@@ -33,6 +33,14 @@ export function Footer() {
             <Link href="/privacy" className="hover:text-slate-900 transition">
               Privacy Policy
             </Link>
+            <a
+              href={siteConfig.social.facebook}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-slate-900 transition"
+            >
+              Facebook
+            </a>
             <a href="/app-ads.txt" className="hover:text-slate-900 transition">
               app-ads.txt
             </a>
