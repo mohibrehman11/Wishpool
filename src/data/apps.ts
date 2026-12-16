@@ -50,7 +50,8 @@ export interface AppProduct {
     | "hardhat"
     | "moon"
     | "video"
-    | "scissors";
+    | "scissors"
+    | "minimize";
   iconImage?: string;
   platforms: {
     android: AppPlatformLink;
@@ -1008,6 +1009,112 @@ export const apps: AppProduct[] = [
         question: "Does it overwrite my original gallery photos?",
         answer:
           "No. Editing is non-destructive and exports save into Pictures/BG Eraser Cutout while preserving your original images.",
+      },
+    ],
+  },
+  {
+    slug: "tinyscale-image-compressor",
+    packageId: "app.tinyscale.image",
+    name: "TinyScale: Image Compressor",
+    tagline:
+      "Offline JPG, PNG & WEBP compressor, resizer & crop tool. No uploads needed.",
+    shortDescription:
+      "Shrink, resize, convert, and crop photos 100% offline with target KB compression, batch processing, passport & social presets, and before/after compare.",
+    description: [
+      "Shrink, resize, convert, and crop your photos completely offline with TinyScale — a fast, lightweight Android image studio built for privacy and everyday speed. Compress JPG, PNG, and WEBP files by quality, target file size (50 KB, 100 KB, 200 KB, 500 KB, 1 MB, or custom KB), or resolution percentage, either one by one or in batches.",
+      "Resize in Pixels, Inches, or Centimeters with built-in Passport Photo, WhatsApp DP, Instagram, Facebook Cover, and YouTube Thumbnail presets, inspect clarity with an interactive before/after slider, and save straight to Pictures/TinyScale — with zero ads, zero tracking, and no internet permission required.",
+    ],
+    category: "Photography",
+    featured: true,
+    version: "1.0.0",
+    updatedDate: "Dec 16, 2026",
+    downloads: "New",
+    size: "Offline-First",
+    accentFrom: "#00A896",
+    accentTo: "#0d9488",
+    accentSoft: "#f0fdfa",
+    accentText: "#0f766e",
+    iconKey: "minimize",
+    iconImage: "/images/apps/tinyscale/icon.jpg",
+    platforms: {
+      android: {
+        status: "live",
+        url: "https://play.google.com/store/apps/details?id=app.tinyscale.image",
+        minOs: "Android 7.0+",
+      },
+      ios: {
+        status: "coming-soon",
+        minOs: "iOS 15.0+",
+      },
+    },
+    highlights: [
+      { label: "Formats", value: "JPG/PNG/WEBP" },
+      { label: "Target Size", value: "Exact KB" },
+      { label: "Privacy", value: "Ad-Free" },
+    ],
+    features: [
+      {
+        title: "Smart Single & Batch Compressor",
+        description:
+          "Compress JPG, PNG, and WEBP by quality slider (10%–100%), exact target KB (50 KB to custom KB), or percentage — with batch support and optional EXIF metadata stripping.",
+      },
+      {
+        title: "Precision Resizer & Built-In Presets",
+        description:
+          "Resize by Pixels, Inches, or Centimeters (96/150/300 DPI) with aspect ratio lock and one-tap presets for Passport Photo, WhatsApp DP, Instagram, Facebook Cover, and YouTube Thumbnails.",
+      },
+      {
+        title: "Format Converter, Crop & Rotate",
+        description:
+          "Convert seamlessly between JPG, PNG, and WEBP offline, crop freely or with 1:1, 4:3, 16:9, and 9:16 ratios, and rotate or flip in one tap.",
+      },
+      {
+        title: "Before/After Compare & Offline Privacy",
+        description:
+          "Drag the interactive split slider to inspect quality and percentage saved, track storage totals in History, and process everything 100% locally with zero ads and zero uploads.",
+      },
+    ],
+    previews: [
+      {
+        title: "All-in-One Image Studio",
+        subtitle: "Compress, resize, convert & crop in one tap",
+        badge: "Home",
+        image: "/images/apps/tinyscale/screen-1.jpg",
+      },
+      {
+        title: "Quality & Target KB",
+        subtitle: "Hit exact KB targets or batch compress photos",
+        badge: "Compress",
+        image: "/images/apps/tinyscale/screen-2.jpg",
+      },
+      {
+        title: "Before & After Slider",
+        subtitle: "Inspect clarity and see exact storage saved",
+        badge: "Compare",
+        image: "/images/apps/tinyscale/screen-3.jpg",
+      },
+      {
+        title: "Precision Resizer",
+        subtitle: "Pixels, inches, cm & Passport/Social presets",
+        badge: "Resize",
+        image: "/images/apps/tinyscale/screen-4.jpg",
+      },
+    ],
+    faq: [
+      {
+        question: "Does TinyScale upload my photos to a server?",
+        answer:
+          "No. TinyScale performs 100% of compression, resizing, conversion, and cropping locally on your device with no internet permission, no account, and no ads.",
+      },
+      {
+        question: "Can I compress an image to a specific KB size like 100 KB?",
+        answer:
+          "Yes! Choose Target File Size mode and pick 50 KB, 100 KB, 200 KB, 500 KB, 1 MB, or enter any custom KB target.",
+      },
+      {
+        question: "Does it support batch compression?",
+        answer:
+          "Yes, you can select multiple images at once, monitor progress, compare results, and save or share them all together.",
       },
     ],
   },
