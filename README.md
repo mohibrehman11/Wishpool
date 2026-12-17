@@ -77,4 +77,4 @@ All practice questions are based on publicly available DVSA materials.
 
 If you have any questions or concerns regarding this privacy policy or our handling of your personal data, please contact us at:
 
-**Email**: wishpool.arcade@gmail.com
+**Email**: wishpoolarcade@gmail.com
