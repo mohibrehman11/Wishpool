@@ -51,7 +51,8 @@ export interface AppProduct {
     | "moon"
     | "video"
     | "scissors"
-    | "minimize";
+    | "minimize"
+    | "scan";
   iconImage?: string;
   platforms: {
     android: AppPlatformLink;
@@ -1115,6 +1116,108 @@ export const apps: AppProduct[] = [
         question: "Does it support batch compression?",
         answer:
           "Yes, you can select multiple images at once, monitor progress, compare results, and save or share them all together.",
+      },
+    ],
+  },
+  {
+    slug: "docid-scanner",
+    packageId: "app.docscanner.idcard.ocr",
+    name: "DocID Scanner",
+    tagline:
+      "Offline PDF document scanner, true-scale ID card sheet maker & free on-device OCR.",
+    shortDescription:
+      "Scan documents and front/back ID cards onto a single true-scale A4 PDF, extract searchable text with offline OCR, and export with zero forced watermarks.",
+    description: [
+      "DocID Scanner is a fast, privacy-first Android document, ID card, and offline OCR scanner built with zero forced watermarks and zero login walls. Capture crisp multi-page documents or stitch the front and back of an ID card onto a single A4 page with exact ISO/IEC 7810 ID-1 proportions.",
+      "Powered by on-device Google ML Kit Document Scanning and Text Recognition, DocID Scanner extracts editable text completely offline and indexes every scan locally so searching any word finds your document in seconds — with optional custom security watermarks (like FOR KYC ONLY), expiry reminders, and direct saving to Downloads or any folder.",
+    ],
+    category: "Tools",
+    featured: true,
+    version: "1.0.0",
+    updatedDate: "Dec 24, 2026",
+    downloads: "New",
+    size: "Offline-First",
+    accentFrom: "#1d4ed8",
+    accentTo: "#0284c7",
+    accentSoft: "#eff6ff",
+    accentText: "#1d4ed8",
+    iconKey: "scan",
+    iconImage: "/images/apps/docid-scanner/icon.jpg",
+    platforms: {
+      android: {
+        status: "live",
+        url: "https://play.google.com/store/apps/details?id=app.docscanner.idcard.ocr",
+        minOs: "Android 7.0+",
+      },
+      ios: {
+        status: "coming-soon",
+        minOs: "iOS 15.0+",
+      },
+    },
+    highlights: [
+      { label: "Watermarks", value: "None Forced" },
+      { label: "OCR Search", value: "100% Offline" },
+      { label: "ID Card Sheet", value: "True-Scale A4" },
+    ],
+    features: [
+      {
+        title: "True-Scale 1-Page ID Card Sheet",
+        description:
+          "Guided Front + Back ID capture stitched onto a single A4 sheet preserving exact ISO/IEC 7810 ID-1 proportions (1.586:1), plus optional expiry tracking.",
+      },
+      {
+        title: "Free On-Device OCR & Searchable Index",
+        description:
+          "Extract editable text from any scan completely offline using ML Kit Text Recognition and search across your entire local document library by keyword.",
+      },
+      {
+        title: "Zero Forced Watermarks & Custom KYC Stamps",
+        description:
+          "Export clean PDFs by default without forced app branding, or optionally apply your own custom security watermark such as 'FOR KYC ONLY'.",
+      },
+      {
+        title: "100% Offline Privacy & Save Anywhere",
+        description:
+          "All scans, OCR text, and PDFs stay strictly on-device with no account required, excluded from unencrypted cloud backups, and exportable straight to Downloads or SD card.",
+      },
+    ],
+    previews: [
+      {
+        title: "Smart Document Scan",
+        subtitle: "Auto-edge detection & crisp multi-page PDF export",
+        badge: "Scanner",
+      },
+      {
+        title: "Front & Back ID Sheet",
+        subtitle: "True-scale 1-page A4 layout with optional expiry alerts",
+        badge: "ID Cards",
+      },
+      {
+        title: "Offline OCR & Search",
+        subtitle: "Extract editable text and search any word locally",
+        badge: "OCR",
+      },
+      {
+        title: "Clean & Private PDFs",
+        subtitle: "Zero forced watermarks + optional custom KYC stamp",
+        badge: "Privacy",
+      },
+    ],
+    faq: [
+      {
+        question: "Are my scanned documents or ID cards uploaded to a server?",
+        answer:
+          "No. All document scanning, OCR text recognition, and PDF generation run 100% locally on your device with no login wall and no cloud uploads.",
+      },
+      {
+        question: "Does DocID Scanner put forced watermarks on my PDFs?",
+        answer:
+          "No. Exported PDFs are completely clean by default. You can optionally add your own custom security watermark (such as 'FOR KYC ONLY') whenever you want.",
+      },
+      {
+        question: "Can I save PDFs directly to my Downloads folder?",
+        answer:
+          "Yes, DocID Scanner uses Android's Storage Access Framework so you can save directly to Downloads, SD card, or any folder you choose.",
       },
     ],
   },
