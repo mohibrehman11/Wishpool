@@ -1,19 +1,33 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { apps, appCategories, type AppCategory } from "@/data/apps";
+import { apps, appCategories, type AppCategory, type AppProduct } from "@/data/apps";
 import { AppIcon } from "@/components/AppIcon";
 import { StoreBadges } from "@/components/StoreBadges";
 
+function shuffleApps(items: AppProduct[]): AppProduct[] {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
 export function AppCatalog() {
   const [selectedCategory, setSelectedCategory] = useState<"All" | AppCategory>("All");
+  const [orderedApps, setOrderedApps] = useState<AppProduct[]>(apps);
+
+  useEffect(() => {
+    setOrderedApps(shuffleApps(apps));
+  }, []);
 
   const filteredApps =
     selectedCategory === "All"
-      ? apps
-      : apps.filter((app) => app.category === selectedCategory);
+      ? orderedApps
+      : orderedApps.filter((app) => app.category === selectedCategory);
 
   return (
     <div>
