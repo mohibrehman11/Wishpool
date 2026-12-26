@@ -1,80 +1,57 @@
-# Wishpool
+# Wishpool — Privacy Policy
 
-**Privacy Policy**
+**Effective / Last Updated:** December 26, 2026  
+**Website:** https://wishpool-arcade.pages.dev  
+**Contact Email:** wishpoolarcade@gmail.com
 
-Your privacy is important to us. This privacy policy explains how we collect, use, and protect your personal information across our suite of apps. Please read this policy carefully to understand our views and practices regarding your personal data and how we will treat it. We reserve the right to change our privacy policy anytime.
+Wishpool ("we," "us," or "our") builds offline-first, privacy-respecting mobile applications for Android and iOS. This Privacy Policy explains how information is handled across our website and mobile applications (the "Apps").
 
-**1. Introduction**
+## 1. Scope & Apps Covered
+This policy applies to all apps published by **Wishpool** on Google Play and the Apple App Store, including:
+- Bubble Level 3D - Spirit Level (`bubble.level.ruler.app`)
+- Islam Basics: Salah & Duas (`com.wishpool.islambasics`)
+- BMI Calculator - Weight Track (`com.wishpool.bmi_calculator`)
+- Driving Theory Test Practise (`uk.dvla.driving.theorytest`)
+- Pencil Sketch: Photo Drawing (`com.artify.pencil.sketch.drawing`)
+- PrimeBuild: Construction Calc (`com.primebuild.constructioncalculator`)
+- SalahWay: Prayer Time & Quran (`com.salahway.prayertimes`)
+- OneTake Cam (`com.onetake.cam`)
+- BG Eraser & Cutout (`app.bgeraser.cutout`)
+- TinyScale: Image Compressor (`app.tinyscale.image`)
+- DocID Scanner (`app.docscanner.idcard.ocr`)
 
-This privacy policy applies to the mobile applications (the "Apps") provided by the developer ("we," "us," or "our"). We are committed to ensuring your privacy while using our Apps. Please note, we do not collect any data on behalf of third-party platforms such as Apple Inc., Google Play, or other app stores.
+## 2. Offline-First & Account-Free Design
+- Our Apps do not require user accounts or logins.
+- Photos, videos, sketches, cutouts, compressed images, scanned documents, ID cards, OCR text, BMI entries, calculation history, and prayer logs are processed and stored locally on your device. We do not upload or store your personal files on Wishpool servers.
 
-If you are under the age of 16, you must obtain consent from a parent or guardian before providing us with any personal information.
+## 3. Device Permissions & Feature-Specific Disclosures
+- **Documents, ID Cards & Offline OCR (DocID Scanner):** Document scanning, ID card stitching, OCR (on-device Google ML Kit), and PDF exports run 100% locally on-device and are excluded from unencrypted cloud backups.
+- **Photos & Media (BG Eraser & Cutout, TinyScale, Pencil Sketch):** Uses Android's System Photo Picker and Storage Access Framework / Scoped Storage without broad gallery read access; all processing runs locally on-device.
+- **Camera & Microphone (OneTake Cam):** Used strictly to record video/audio clips and stitch them locally on-device (Media3 / AVFoundation).
+- **Optional Location, Maps & Audio Streaming (SalahWay):** Optional GPS/city location for prayer times & Qibla; transient coordinate queries over HTTPS to OpenStreetMap Overpass API for Nearby Mosques, map tiles from OpenStreetMap, and user-initiated Quran audio streams from Islamic Network CDN.
+- **Device Sensors (Bubble Level 3D, SalahWay):** Accelerometer, gyroscope, and compass read locally on-device only.
+- **Notifications & Alarms (SalahWay):** Used strictly for user-enabled prayer reminders.
 
-**2. Information We Collect**
+## 4. Advertising, Consent & Third-Party Services
+- **Ad-Free Apps:** Apps such as TinyScale, SalahWay, BG Eraser & Cutout, and PrimeBuild ship without ads or `AD_ID`.
+- **Ad-Supported Apps (Google AdMob & UMP):** Ad-supported apps use Google AdMob and, where required (EEA, UK, applicable US states), Google's User Messaging Platform (UMP) consent dialog. Google AdMob may collect the Advertising ID (`AD_ID`), IP-derived approximate location, and ad diagnostics. See https://policies.google.com/technologies/ads.
+- **On-Device Google ML Kit:** Processes documents/images locally; Google Play Services may collect minimal ephemeral diagnostics for model delivery (https://developers.google.com/ml-kit/android-data-disclosure).
+- **Crash Diagnostics:** Certain apps may use Firebase Crashlytics/Analytics strictly for crash stability; personal photos, scans, ID cards, and OCR text are never included.
+- We do not sell your personal data.
 
-We may collect, store, and use the following types of personal information:
+## 5. In-App Purchases & Subscriptions
+Where offered, billing and auto-renewable subscriptions are processed exclusively by Google Play or the Apple App Store and managed through your store account settings.
 
-- **Device and Usage Information**: This includes data about your device and interactions with the Apps, such as session durations, app launches, updates, in-app purchases, operating system, device model, geographic location, referral source, and usage patterns.
-- **User-Provided Information**: Information you provide to us when you register, subscribe, sign up for email notifications, enter competitions, or interact with us in any other way.
-- **Other Information**: Any additional information you choose to send us, whether through forms, feedback, or in-app communication.
+## 6. Data Security, Retention & Deletion
+All network requests use encrypted HTTPS. Because no Wishpool user accounts exist, you can delete local data anytime inside the app, via device App Settings, or by uninstalling the app. For support-email deletion requests, email `wishpoolarcade@gmail.com`.
 
-**3. How We Use Your Personal Information**
+## 7. Children's Privacy
+Our Apps are intended for general audiences and are not directed to children under 13 (or under 16 in the EEA/UK). We do not knowingly collect personal data from children.
 
-We use the personal information we collect for the following purposes:
+## 8. Disclaimers
+- **Driving Theory Test Practise:** Independent preparation tool not affiliated with or endorsed by the UK DVSA or any UK government agency. Practice materials are inspired by publicly available DVSA information (https://www.gov.uk/theory-test).
+- **BMI Calculator - Weight Track:** General informational screening estimate only; not a substitute for professional medical advice, diagnosis, or treatment.
 
-- To send you email notifications or other communications you’ve requested.
-- To provide newsletters or marketing materials that we believe may be of interest to you (you can opt-out at any time).
-- To send you prizes if you win a contest.
-- To respond to your inquiries, feedback, and support requests.
-- To improve the functionality and user experience of our Apps.
-- To share aggregated, non-identifiable data with third parties for analytical purposes.
-- To invite you to review our Apps or leave feedback on third-party platforms (e.g., App Store, Trustpilot).
-
-**4. Auto-Renewable Subscription Terms**
-
-Some of our Apps may offer subscriptions with automatic renewals. If a free trial is available, it is provided at our discretion and can be revoked at any time. Subscription plans will automatically renew as a paid service unless you disable auto-renewal at least 24 hours before the trial period ends.
-
-Payments for subscriptions will be processed through your app store account (e.g., iTunes, Google Play). If you make a purchase before your trial ends, you will forfeit any remaining portion of the free trial.
-
-You can manage your subscription settings, including cancellations and auto-renewals, directly through your app store account settings.
-
-If a payment fails, access to certain features may be suspended. You may resume your subscription at any time.
-
-**5. Disclosures**
-
-We may share your personal information with our employees, agents, contractors, or service providers to fulfill the purposes outlined in this privacy policy. Additionally, we may disclose your information:
-
-- If required by law.
-- In connection with any legal proceedings or potential legal actions.
-- To protect our legal rights and interests, including fraud prevention and credit risk reduction.
-- In the event of a business transfer or sale.
-- To comply with court orders or other legal obligations, if necessary.
-
-We do not sell or share your personal data with third parties for marketing purposes without your explicit consent.
-
-**6. International Data Transfers**
-
-Your personal data may be stored and processed in various countries, including those outside your home country. Some countries may have data protection laws that differ from those in your country. By using our Apps, you consent to these international transfers.
-
-**7. Security of Your Data**
-
-We take reasonable steps to protect your personal information from loss, misuse, and unauthorized access. We use secure servers, encryption methods (SSL), and other industry-standard security measures to protect your data.
-
-**8. Changes to This Privacy Policy**
-
-We may update this privacy policy periodically. When changes are made, they will be posted here with an updated date. In some cases, we may notify you via email or within the Apps. It’s important to review the privacy policy regularly to stay informed of any updates.
-
-**9. Your Rights**
-
-You have the right to request access to the personal information we hold about you, subject to providing proof of your identity. You may also request corrections to your personal information or ask us to stop processing it for marketing purposes by contacting us or and can leave using our apps / products.
-
-
-**10. Disclaimer:**
-This app is an independent preparation tool for the UK Driving Theory Test. It is not affiliated with or endorsed by the Driver and Vehicle Standards Agency (DVSA) or any UK government agency.
-All practice questions are based on publicly available DVSA materials.
-
-**11. Contact Us**
-
-If you have any questions or concerns regarding this privacy policy or our handling of your personal data, please contact us at:
-
-**Email**: wishpoolarcade@gmail.com
+## 9. Contact Us
+**Email:** wishpoolarcade@gmail.com  
+**Support:** https://wishpool-arcade.pages.dev/support

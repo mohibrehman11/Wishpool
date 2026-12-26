@@ -1,219 +1,393 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { apps } from "@/data/apps";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: `Privacy Policy for ${siteConfig.name} mobile applications on Android and iOS.`,
+  description: `Privacy Policy for ${siteConfig.name} Android and iOS mobile applications.`,
 };
+
+const LAST_UPDATED = "December 26, 2026";
 
 export default function PrivacyPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
       <p className="text-xs font-semibold uppercase tracking-widest text-slate-400">
-        Legal
+        Legal &amp; Compliance
       </p>
       <h1 className="mt-2 text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl">
         Privacy Policy
       </h1>
-      <p className="mt-4 text-base leading-relaxed text-slate-600">
-        Your privacy is important to us. This privacy policy explains how{" "}
-        {siteConfig.name} collects, uses, and protects your personal information
-        across our suite of apps. Please read this policy carefully to understand
-        our views and practices regarding your personal data and how we will treat
-        it. We reserve the right to change our privacy policy anytime.
+      <p className="mt-2 text-sm text-slate-500">
+        Effective / Last Updated: <strong className="text-slate-700">{LAST_UPDATED}</strong>
+      </p>
+      <p className="mt-5 text-base leading-relaxed text-slate-600">
+        {siteConfig.name} (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) builds
+        offline-first, privacy-respecting mobile applications for Android and iOS.
+        This Privacy Policy explains how information is handled across our website (
+        <a
+          href={siteConfig.url}
+          className="text-blue-600 underline underline-offset-4 hover:text-blue-700"
+        >
+          {siteConfig.url}
+        </a>
+        ) and our suite of mobile applications (the &ldquo;Apps&rdquo;).
       </p>
 
-      <div className="mt-10 space-y-8 text-sm sm:text-base leading-relaxed text-slate-600">
+      <div className="mt-10 space-y-9 text-sm sm:text-base leading-relaxed text-slate-600">
+        {/* 1. Scope & Apps Covered */}
         <section>
-          <h2 className="text-lg font-semibold text-slate-900">1. Introduction</h2>
+          <h2 className="text-lg font-semibold text-slate-900">
+            1. Scope &amp; Apps Covered
+          </h2>
           <p className="mt-2">
-            This privacy policy applies to the mobile applications (the &ldquo;Apps&rdquo;)
-            provided by the developer (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;). We are committed to
-            ensuring your privacy while using our Apps. Please note, we do not collect
-            any data on behalf of third-party platforms such as Apple Inc., Google
-            Play, or other app stores.
+            This Privacy Policy applies to all mobile applications published by{" "}
+            <strong className="text-slate-900">{siteConfig.developerName}</strong> on
+            Google Play and the Apple App Store, including:
           </p>
-          <p className="mt-2">
-            If you are under the age of 16, you must obtain consent from a parent or
-            guardian before providing us with any personal information.
+          <ul className="mt-3 grid gap-1.5 sm:grid-cols-2 list-disc pl-5 text-sm">
+            {apps.map((app) => (
+              <li key={app.slug}>
+                <Link
+                  href={`/apps/${app.slug}`}
+                  className="font-medium text-slate-800 hover:text-blue-600 transition"
+                >
+                  {app.name}
+                </Link>{" "}
+                <span className="text-xs text-slate-400">({app.packageId})</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3">
+            We do not collect data on behalf of third-party app stores such as Google
+            Play or Apple Inc.
           </p>
         </section>
 
+        {/* 2. Privacy-First, Offline-First Design */}
         <section>
           <h2 className="text-lg font-semibold text-slate-900">
-            2. Information We Collect
+            2. Offline-First &amp; Account-Free Design
           </h2>
           <p className="mt-2">
-            We may collect, store, and use the following types of personal information:
+            Our Apps are designed to work without user registration or accounts. We do
+            not require your name, phone number, or account login to use core features.
           </p>
           <ul className="mt-3 list-disc space-y-2 pl-5">
             <li>
-              <strong className="text-slate-900">Device and Usage Information:</strong>{" "}
-              Data about your device and interactions with the Apps, such as session
-              durations, app launches, updates, in-app purchases, operating system,
-              device model, geographic location, referral source, and usage patterns.
+              <strong className="text-slate-900">Your Files Stay on Your Device:</strong>{" "}
+              Photos, videos, sketches, cutouts, compressed images, scanned documents,
+              ID cards, OCR text, BMI entries, calculation history, and prayer tracker
+              logs are processed and stored locally on your device. We do not upload or
+              store your personal files on Wishpool servers.
             </li>
             <li>
-              <strong className="text-slate-900">User-Provided Information:</strong>{" "}
-              Information you provide to us when you register, subscribe, sign up for
-              email notifications, enter competitions, or interact with us in any
-              other way.
-            </li>
-            <li>
-              <strong className="text-slate-900">Other Information:</strong> Any
-              additional information you choose to send us, whether through forms,
-              feedback, or in-app communication.
+              <strong className="text-slate-900">Support Communications:</strong> If you
+              voluntarily email us for support, we use your email address and message
+              solely to respond to your inquiry.
             </li>
           </ul>
         </section>
 
+        {/* 3. Permissions & On-Device Processing */}
         <section>
           <h2 className="text-lg font-semibold text-slate-900">
-            3. How We Use Your Personal Information
+            3. Device Permissions &amp; Feature-Specific Disclosures
           </h2>
           <p className="mt-2">
-            We use the personal information we collect for the following purposes:
+            Each App requests only the minimum permissions needed for its user-facing
+            features:
           </p>
-          <ul className="mt-3 list-disc space-y-1.5 pl-5">
-            <li>To send you email notifications or other communications you have requested.</li>
+          <ul className="mt-3 list-disc space-y-2.5 pl-5">
             <li>
-              To provide newsletters or marketing materials that we believe may be of
-              interest to you (you can opt out at any time).
-            </li>
-            <li>To send you prizes if you win a contest.</li>
-            <li>To respond to your inquiries, feedback, and support requests.</li>
-            <li>To improve the functionality and user experience of our Apps.</li>
-            <li>
-              To share aggregated, non-identifiable data with third parties for
-              analytical purposes.
+              <strong className="text-slate-900">
+                Documents, ID Cards &amp; Offline OCR (DocID Scanner):
+              </strong>{" "}
+              Document scanning, ID card stitching, e-signatures, OCR text extraction
+              (via on-device Google ML Kit), and PDF exports run 100% locally on your
+              device. Sensitive local scan folders and databases are excluded from
+              unencrypted cloud backups.
             </li>
             <li>
-              To invite you to review our Apps or leave feedback on third-party
-              platforms (e.g., App Store, Google Play, Trustpilot).
+              <strong className="text-slate-900">
+                Photos &amp; Image Editing (BG Eraser &amp; Cutout, TinyScale, Pencil
+                Sketch):
+              </strong>{" "}
+              Photo selection uses Android&apos;s privacy-preserving System Photo Picker
+              and Storage Access Framework (SAF) / Scoped Storage so broad gallery read
+              access is not required. All AI cutout segmentation, compression, resizing,
+              and sketching run locally on-device.
+            </li>
+            <li>
+              <strong className="text-slate-900">
+                Camera &amp; Microphone (OneTake Cam):
+              </strong>{" "}
+              Camera and microphone access are used strictly to record your video clips
+              and stitch them locally on your device using native hardware acceleration
+              (Android Media3 / iOS AVFoundation). Recordings never leave your device
+              unless you explicitly share them.
+            </li>
+            <li>
+              <strong className="text-slate-900">
+                Optional Location, Maps &amp; Audio Streaming (SalahWay):
+              </strong>{" "}
+              GPS location is strictly optional and used on-device to calculate prayer
+              times and Qibla direction; you may decline GPS and choose any city
+              manually offline. When you actively use the optional{" "}
+              <em>Nearby Mosque Finder</em> or map view, queried coordinates are sent
+              transiently over HTTPS to OpenStreetMap&apos;s Overpass API and tile
+              servers to display public mosque locations. When you press Play on Quran
+              audio recitations, audio streams are requested from Islamic Network CDN.
+            </li>
+            <li>
+              <strong className="text-slate-900">
+                Device Sensors (Bubble Level 3D, SalahWay):
+              </strong>{" "}
+              Accelerometer, gyroscope, and magnetometer/compass sensors are read
+              locally in real time for leveling, angle measurement, and Qibla compass
+              alignment.
+            </li>
+            <li>
+              <strong className="text-slate-900">
+                Notifications &amp; Alarms (SalahWay):
+              </strong>{" "}
+              Notification and optional exact-alarm permissions are used solely to
+              deliver user-enabled prayer reminders.
             </li>
           </ul>
         </section>
 
+        {/* 4. Advertising, Consent & Third-Party Services */}
         <section>
           <h2 className="text-lg font-semibold text-slate-900">
-            4. Auto-Renewable Subscription Terms
+            4. Advertising, Consent &amp; Third-Party Services
           </h2>
           <p className="mt-2">
-            Some of our Apps may offer subscriptions with automatic renewals. If a
-            free trial is available, it is provided at our discretion and can be
-            revoked at any time. Subscription plans will automatically renew as a
-            paid service unless you disable auto-renewal at least 24 hours before the
-            trial period ends.
+            Some Wishpool Apps are completely ad-free (such as{" "}
+            <em>TinyScale: Image Compressor</em>, <em>SalahWay</em>,{" "}
+            <em>BG Eraser &amp; Cutout</em>, and <em>PrimeBuild: Construction Calc</em>
+            ), while others display ads to remain free to use.
           </p>
-          <p className="mt-2">
-            Payments for subscriptions will be processed through your app store
-            account (e.g., Apple App Store, Google Play). If you make a purchase
-            before your trial ends, you will forfeit any remaining portion of the
-            free trial. You can manage your subscription settings, including
-            cancellations and auto-renewals, directly through your app store account
-            settings.
-          </p>
-          <p className="mt-2">
-            If a payment fails, access to certain features may be suspended. You may
-            resume your subscription at any time.
-          </p>
-        </section>
-
-        <section>
-          <h2 className="text-lg font-semibold text-slate-900">5. Disclosures</h2>
-          <p className="mt-2">
-            We may share your personal information with our employees, agents,
-            contractors, or service providers to fulfill the purposes outlined in
-            this privacy policy. Additionally, we may disclose your information:
-          </p>
-          <ul className="mt-3 list-disc space-y-1.5 pl-5">
-            <li>If required by law.</li>
-            <li>In connection with any legal proceedings or potential legal actions.</li>
+          <ul className="mt-3 list-disc space-y-2.5 pl-5">
             <li>
-              To protect our legal rights and interests, including fraud prevention
-              and credit risk reduction.
+              <strong className="text-slate-900">
+                Google AdMob &amp; Advertising ID (AD_ID):
+              </strong>{" "}
+              Ad-supported Apps use Google AdMob, which may collect device identifiers
+              (such as the Android Advertising ID), IP-derived approximate location, and
+              ad interaction diagnostics to serve and measure ads. You can reset or
+              limit ad personalization anytime in your device settings (Android:{" "}
+              <em>Settings → Google → Ads</em>; iOS:{" "}
+              <em>Settings → Privacy &amp; Security → Tracking</em>). Learn how Google
+              uses data at{" "}
+              <a
+                href="https://policies.google.com/technologies/ads"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-600 underline underline-offset-4 hover:text-blue-700"
+              >
+                policies.google.com/technologies/ads
+              </a>
+              .
             </li>
-            <li>In the event of a business transfer or sale.</li>
-            <li>To comply with court orders or other legal obligations, if necessary.</li>
+            <li>
+              <strong className="text-slate-900">
+                Regional Consent (Google UMP):
+              </strong>{" "}
+              Where required by law (including the EEA, UK, and applicable US states),
+              ad-supported Apps present Google&apos;s User Messaging Platform (UMP)
+              consent dialog so you can choose personalized or non-personalized ads and
+              update your choice anytime in App settings.
+            </li>
+            <li>
+              <strong className="text-slate-900">
+                On-Device Google ML Kit:
+              </strong>{" "}
+              Apps using Google Play Services ML Kit (document scanning, OCR, subject
+              segmentation) process your images and documents locally on-device. Google
+              Play Services may collect minimal ephemeral diagnostics for model
+              delivery; see{" "}
+              <a
+                href="https://developers.google.com/ml-kit/android-data-disclosure"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-600 underline underline-offset-4 hover:text-blue-700"
+              >
+                Google ML Kit Data Disclosure
+              </a>
+              .
+            </li>
+            <li>
+              <strong className="text-slate-900">
+                Crash Diagnostics &amp; Stability:
+              </strong>{" "}
+              Certain Apps may use Firebase Crashlytics or aggregate app diagnostics to
+              identify crashes and improve stability. Personal photos, scanned
+              documents, ID cards, and OCR text are never included in crash reports.
+            </li>
           </ul>
           <p className="mt-3">
-            We do not sell or share your personal data with third parties for
-            marketing purposes without your explicit consent.
+            We do not sell your personal information to third parties.
           </p>
         </section>
 
+        {/* 5. In-App Purchases & Subscriptions */}
         <section>
           <h2 className="text-lg font-semibold text-slate-900">
-            6. International Data Transfers
+            5. In-App Purchases &amp; Auto-Renewable Subscriptions
           </h2>
           <p className="mt-2">
-            Your personal data may be stored and processed in various countries,
-            including those outside your home country. Some countries may have data
-            protection laws that differ from those in your country. By using our Apps,
-            you consent to these international transfers.
+            If any Wishpool App offers optional in-app purchases or auto-renewable
+            subscriptions, all billing and payment processing is handled securely by
+            Google Play or the Apple App Store. We never receive or store your payment
+            card details.
+          </p>
+          <p className="mt-2">
+            Where subscriptions are offered, plans renew automatically unless canceled
+            at least 24 hours before the end of the current period or free trial. You
+            can manage or cancel subscriptions at any time in your Google Play or Apple
+            App Store account settings.
           </p>
         </section>
 
+        {/* 6. Data Security, Retention & Deletion */}
         <section>
           <h2 className="text-lg font-semibold text-slate-900">
-            7. Security of Your Data
+            6. Data Security, Retention &amp; Deletion
           </h2>
           <p className="mt-2">
-            We take reasonable steps to protect your personal information from loss,
-            misuse, and unauthorized access. We use secure servers, encryption
-            methods (SSL), and other industry-standard security measures to protect
-            your data.
+            All network communications made by our Apps (such as ad requests, optional
+            map/audio lookups, or ML model downloads) use encrypted HTTPS transport.
           </p>
+          <p className="mt-2">
+            <strong className="text-slate-900">How to Delete Your Data:</strong> Because
+            we do not create user accounts or host your files on Wishpool servers, you
+            have full control over your local data at all times:
+          </p>
+          <ul className="mt-2 list-disc space-y-1.5 pl-5">
+            <li>Delete individual scans, drafts, or history items directly inside the App.</li>
+            <li>Clear all local app data via your device&apos;s App Settings, or uninstall the App to permanently remove all local databases and files.</li>
+            <li>
+              If you previously emailed us at{" "}
+              <a
+                href={`mailto:${siteConfig.email}`}
+                className="text-blue-600 underline underline-offset-4 hover:text-blue-700"
+              >
+                {siteConfig.email}
+              </a>{" "}
+              and want your support correspondence deleted, email us and we will delete
+              it promptly.
+            </li>
+          </ul>
         </section>
 
+        {/* 7. Children's Privacy */}
         <section>
           <h2 className="text-lg font-semibold text-slate-900">
-            8. Changes to This Privacy Policy
+            7. Children&apos;s Privacy
           </h2>
           <p className="mt-2">
-            We may update this privacy policy periodically. When changes are made,
-            they will be posted here with an updated date. In some cases, we may
-            notify you via email or within the Apps. It is important to review the
-            privacy policy regularly to stay informed of any updates.
+            Our Apps are intended for a general audience and are not directed to
+            children under 13 (or under 16 in the EEA/UK where applicable). We do not
+            knowingly collect personal information from children. If you believe a child
+            has sent us personal information via support email, please contact us so we
+            can promptly remove it.
           </p>
         </section>
 
+        {/* 8. Your Privacy Rights */}
         <section>
-          <h2 className="text-lg font-semibold text-slate-900">9. Your Rights</h2>
+          <h2 className="text-lg font-semibold text-slate-900">
+            8. Your Privacy Rights (GDPR, UK GDPR &amp; CCPA/CPRA)
+          </h2>
           <p className="mt-2">
-            You have the right to request access to the personal information we hold
-            about you, subject to providing proof of your identity. You may also
-            request corrections to your personal information or ask us to stop
-            processing it for marketing purposes by contacting us, and you may stop
-            using our apps and products at any time.
+            Depending on your jurisdiction, you may have the right to request access to,
+            correction of, or deletion of personal data we hold, or to opt out of
+            personalized advertising. You can exercise ad preferences directly in-app
+            (where available) or via your device settings, and contact us directly for
+            any privacy request.
           </p>
         </section>
 
-        <section className="rounded-2xl border border-slate-200 bg-slate-50 p-5">
-          <h2 className="text-lg font-semibold text-slate-900">10. Disclaimer</h2>
-          <p className="mt-2">
-            Our UK Driving Theory Test app is an independent preparation tool for the
-            UK Driving Theory Test. It is not affiliated with or endorsed by the
-            Driver and Vehicle Standards Agency (DVSA) or any UK government agency.
-            All practice questions are based on publicly available DVSA materials.
-          </p>
+        {/* 9. App-Specific Disclaimers */}
+        <section className="space-y-4">
+          <h2 className="text-lg font-semibold text-slate-900">
+            9. App-Specific Disclaimers
+          </h2>
+          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+            <h3 className="text-sm font-semibold text-slate-900">
+              Driving Theory Test Practise (UK DVSA Independence Notice)
+            </h3>
+            <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
+              Our Driving Theory Test Practise app is an independent preparation tool
+              for the UK Driving Theory Test. It is not affiliated with, endorsed by, or
+              connected to the Driver and Vehicle Standards Agency (DVSA) or any UK
+              government agency. Practice questions are created by our team and inspired
+              by publicly available DVSA information (
+              <a
+                href="https://www.gov.uk/theory-test"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-600 underline underline-offset-4 hover:text-blue-700"
+              >
+                gov.uk/theory-test
+              </a>
+              ).
+            </p>
+          </div>
+          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+            <h3 className="text-sm font-semibold text-slate-900">
+              BMI Calculator - Weight Track (Health Information Disclaimer)
+            </h3>
+            <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
+              Body Mass Index (BMI) calculations and weight range estimates provided by
+              our app are for general informational screening purposes only and are not
+              a substitute for professional medical advice, diagnosis, or treatment.
+              Always consult a qualified healthcare provider regarding personal health
+              or weight goals.
+            </p>
+          </div>
         </section>
 
+        {/* 10. Changes & Contact */}
         <section>
-          <h2 className="text-lg font-semibold text-slate-900">11. Contact Us</h2>
+          <h2 className="text-lg font-semibold text-slate-900">
+            10. Changes to This Policy &amp; Contact Us
+          </h2>
           <p className="mt-2">
-            If you have any questions or concerns regarding this privacy policy or
-            our handling of your personal data, please contact us at:
+            We may update this Privacy Policy from time to time to reflect new apps,
+            features, or regulatory requirements. Updates will be posted on this page
+            with a revised &ldquo;Last Updated&rdquo; date.
           </p>
           <p className="mt-3">
-            <strong className="text-slate-900">Email:</strong>{" "}
-            <a
-              href={`mailto:${siteConfig.email}`}
-              className="font-medium text-blue-600 underline underline-offset-4 hover:text-blue-700"
-            >
-              {siteConfig.email}
-            </a>
+            If you have any questions, data deletion requests, or privacy concerns,
+            contact us at:
           </p>
+          <div className="mt-3 rounded-2xl border border-slate-200 bg-white p-4 text-sm space-y-1">
+            <div>
+              <strong className="text-slate-900">Developer:</strong>{" "}
+              {siteConfig.developerName}
+            </div>
+            <div>
+              <strong className="text-slate-900">Email:</strong>{" "}
+              <a
+                href={`mailto:${siteConfig.email}`}
+                className="font-medium text-blue-600 underline underline-offset-4 hover:text-blue-700"
+              >
+                {siteConfig.email}
+              </a>
+            </div>
+            <div>
+              <strong className="text-slate-900">Support Page:</strong>{" "}
+              <Link
+                href="/support"
+                className="font-medium text-blue-600 underline underline-offset-4 hover:text-blue-700"
+              >
+                {siteConfig.url}/support
+              </Link>
+            </div>
+          </div>
         </section>
       </div>
     </div>
