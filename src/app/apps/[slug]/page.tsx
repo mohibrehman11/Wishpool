@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, CheckCircle2, Info, Mail, ShieldCheck } from "lucide-react";
+import { ArrowLeft, CheckCircle2, Globe, Info, Mail, ShieldCheck } from "lucide-react";
 import { apps, getAppBySlug } from "@/data/apps";
 import { siteConfig } from "@/data/site";
 import { AppIcon } from "@/components/AppIcon";
@@ -93,6 +93,7 @@ export default async function AppDetailPage({
                 <StoreBadges
                   android={app.platforms.android}
                   ios={app.platforms.ios}
+                  websiteUrl={app.websiteUrl}
                 />
               </div>
             </div>
@@ -254,6 +255,17 @@ export default async function AppDetailPage({
             </dl>
 
             <div className="mt-6 flex flex-col gap-2.5 pt-4 border-t border-slate-200/70">
+              {app.websiteUrl && (
+                <a
+                  href={app.websiteUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-sm font-medium text-blue-600 hover:text-blue-700"
+                >
+                  <Globe className="h-4 w-4 text-blue-500" />
+                  Official App Website
+                </a>
+              )}
               <Link
                 href="/privacy"
                 className="inline-flex items-center gap-2 text-sm font-medium text-slate-700 hover:text-slate-900"

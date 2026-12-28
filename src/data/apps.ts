@@ -58,6 +58,7 @@ export interface AppProduct {
     android: AppPlatformLink;
     ios: AppPlatformLink;
   };
+  websiteUrl?: string;
   highlights: {
     label: string;
     value: string;
@@ -423,6 +424,7 @@ export const apps: AppProduct[] = [
         minOs: "iOS 15.0+",
       },
     },
+    websiteUrl: "https://driving-theory-test.pages.dev/",
     highlights: [
       { label: "Mock Exams", value: "Included" },
       { label: "Hazard Clips", value: "Included" },

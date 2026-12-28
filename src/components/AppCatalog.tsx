@@ -84,6 +84,7 @@ export function AppCatalog() {
               <StoreBadges
                 android={app.platforms.android}
                 ios={app.platforms.ios}
+                websiteUrl={app.websiteUrl}
                 compact
               />
               <span className="inline-flex items-center gap-1 text-sm font-medium text-slate-900 shrink-0">

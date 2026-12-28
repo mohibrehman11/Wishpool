@@ -1,8 +1,10 @@
+import { ExternalLink, Globe } from "lucide-react";
 import type { AppPlatformLink } from "@/data/apps";
 
 interface StoreBadgesProps {
   android: AppPlatformLink;
   ios: AppPlatformLink;
+  websiteUrl?: string;
   compact?: boolean;
 }
 
@@ -22,7 +24,12 @@ function AppleIcon({ className = "w-4 h-4" }: { className?: string }) {
   );
 }
 
-export function StoreBadges({ android, ios, compact = false }: StoreBadgesProps) {
+export function StoreBadges({
+  android,
+  ios,
+  websiteUrl,
+  compact = false,
+}: StoreBadgesProps) {
   if (compact) {
     return (
       <div className="flex flex-wrap items-center gap-2">
@@ -34,6 +41,12 @@ export function StoreBadges({ android, ios, compact = false }: StoreBadgesProps)
           <AppleIcon className="w-3.5 h-3.5 text-slate-500" />
           {ios.status === "live" ? "iOS" : "iOS Soon"}
         </span>
+        {websiteUrl && (
+          <span className="inline-flex items-center gap-1 rounded-full bg-blue-50 px-2.5 py-1 text-xs font-medium text-blue-700">
+            <Globe className="w-3.5 h-3.5" />
+            Web
+          </span>
+        )}
       </div>
     );
   }
@@ -92,6 +105,25 @@ export function StoreBadges({ android, ios, compact = false }: StoreBadgesProps)
             <div className="text-sm font-semibold text-slate-600">App Store</div>
           </div>
         </div>
+      )}
+      {websiteUrl && (
+        <a
+          href={websiteUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-3 rounded-xl border border-slate-300 bg-white px-5 py-3 text-slate-900 transition hover:border-slate-400 hover:bg-slate-50 shadow-2xs"
+        >
+          <Globe className="w-5 h-5 text-blue-600" />
+          <div className="text-left leading-tight">
+            <div className="text-[10px] uppercase tracking-wider text-slate-400">
+              Official Site
+            </div>
+            <div className="text-sm font-semibold inline-flex items-center gap-1">
+              Visit Website
+              <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
+            </div>
+          </div>
+        </a>
       )}
     </div>
   );
