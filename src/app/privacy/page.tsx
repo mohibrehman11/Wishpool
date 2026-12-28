@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: `Privacy Policy for ${siteConfig.name} Android and iOS mobile applications.`,
 };
 
-const LAST_UPDATED = "December 26, 2026";
+const LAST_UPDATED = "December 28, 2026";
 
 export default function PrivacyPage() {
   return (
@@ -166,8 +166,9 @@ export default function PrivacyPage() {
           <p className="mt-2">
             Some Wishpool Apps are completely ad-free (such as{" "}
             <em>TinyScale: Image Compressor</em>, <em>SalahWay</em>,{" "}
-            <em>BG Eraser &amp; Cutout</em>, and <em>PrimeBuild: Construction Calc</em>
-            ), while others display ads to remain free to use.
+            <em>BG Eraser &amp; Cutout</em>, <em>PrimeBuild: Construction Calc</em>,
+            and <em>UK ID &amp; Passport Photo Checker</em>), while others display ads
+            to remain free to use.
           </p>
           <ul className="mt-3 list-disc space-y-2.5 pl-5">
             <li>
@@ -334,6 +335,37 @@ export default function PrivacyPage() {
                 gov.uk/theory-test
               </a>
               ).
+            </p>
+          </div>
+          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+            <h3 className="text-sm font-semibold text-slate-900">
+              UK ID &amp; Passport Photo Checker (Government Non-Affiliation Notice)
+            </h3>
+            <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
+              UK ID &amp; Passport Photo Checker is an independent utility application
+              and is not affiliated with, endorsed by, sponsored by, or officially
+              connected to GOV.UK, HM Passport Office (HMPO), UK Visas and Immigration
+              (UKVI), DVLA, or any other government body. Photo rules referenced in
+              the app are based on publicly available official guidelines (
+              <a
+                href="https://www.gov.uk/photos-for-passports"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-600 underline underline-offset-4 hover:text-blue-700"
+              >
+                gov.uk/photos-for-passports
+              </a>{" "}
+              and{" "}
+              <a
+                href="https://www.gov.uk/visa-photo-rules"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-600 underline underline-offset-4 hover:text-blue-700"
+              >
+                gov.uk/visa-photo-rules
+              </a>
+              ). Final acceptance of any submitted photo always rests with the issuing
+              government authority.
             </p>
           </div>
           <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5">

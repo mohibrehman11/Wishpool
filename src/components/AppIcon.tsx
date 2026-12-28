@@ -1,4 +1,4 @@
-import { BookOpen, Car, Compass, HardHat, Minimize2, Moon, Palette, Scale, ScanLine, Scissors, Video } from "lucide-react";
+import { BookOpen, Car, Compass, HardHat, IdCard, Minimize2, Moon, Palette, Scale, ScanLine, Scissors, Video } from "lucide-react";
 import type { AppProduct } from "@/data/apps";
 
 interface AppIconProps {
@@ -50,6 +50,8 @@ export function AppIcon({ app, size = "md" }: AppIconProps) {
       ? Minimize2
       : app.iconKey === "scan"
       ? ScanLine
+      : app.iconKey === "idcard"
+      ? IdCard
       : Compass;
 
   return (

@@ -52,7 +52,8 @@ export interface AppProduct {
     | "video"
     | "scissors"
     | "minimize"
-    | "scan";
+    | "scan"
+    | "idcard";
   iconImage?: string;
   platforms: {
     android: AppPlatformLink;
@@ -1220,6 +1221,110 @@ export const apps: AppProduct[] = [
         question: "Can I save PDFs directly to my Downloads folder?",
         answer:
           "Yes, DocID Scanner uses Android's Storage Access Framework so you can save directly to Downloads, SD card, or any folder you choose.",
+      },
+    ],
+  },
+  {
+    slug: "uk-id-passport-photo-checker",
+    packageId: "com.passcheck.uk.passport.photo.maker",
+    name: "UK ID & Passport Photo Checker",
+    tagline:
+      "Check & make UK passport, visa & 35×45mm ID photos offline. 6×4\" & A4 prints.",
+    shortDescription:
+      "Validate portraits against 9 official checks, frame with biometric guides, and export digital JPEGs or 300 DPI 6×4\" & A4 print sheets — 100% offline.",
+    description: [
+      "Check, frame, and create compliant UK Passport, UK Visa/eVisa/ETA, Driving Licence, and international ID photos right from your phone — 100% offline and private. Run an instant 9-point compliance check covering dimensions, file size limits, full-colour detection, plain light background, shadow uniformity, face lighting, focus, and draggable biometric crown & chin guides.",
+      "Switch to the built-in Photo Maker Studio to auto-frame inside the biometric oval, pinch-zoom, straighten tilt (-12° to +12°), fine-tune natural lighting, and export ready-to-upload digital JPEGs, single 300+ DPI prints, or tiled 6×4\" lab and A4 home print sheets across 10 UK and global photo types.",
+    ],
+    category: "Photography",
+    featured: true,
+    version: "1.0.0",
+    updatedDate: "Dec 28, 2026",
+    downloads: "New",
+    size: "Offline-First",
+    accentFrom: "#1e3a8a",
+    accentTo: "#2563eb",
+    accentSoft: "#eff6ff",
+    accentText: "#1d4ed8",
+    iconKey: "idcard",
+    iconImage: "/images/apps/uk-id-photo-checker/icon.jpg",
+    platforms: {
+      android: {
+        status: "live",
+        url: "https://play.google.com/store/apps/details?id=com.passcheck.uk.passport.photo.maker",
+        minOs: "Android 8.0+",
+      },
+      ios: {
+        status: "coming-soon",
+        minOs: "iOS 15.0+",
+      },
+    },
+    highlights: [
+      { label: "Photo Types", value: "10 Global" },
+      { label: "Compliance", value: "9-Point Check" },
+      { label: "Privacy", value: "100% Offline" },
+    ],
+    features: [
+      {
+        title: "Instant 9-Point Compliance Checker",
+        description:
+          "Checks pixel dimensions, authority MB caps, colour accuracy, plain light background, shadow uniformity, even face lighting, sharpness, and draggable mm head-height guides.",
+      },
+      {
+        title: "Built-In Photo Maker Studio",
+        description:
+          "Auto-frame inside the biometric oval, pinch-to-zoom, straighten tilt (-12° to +12°), adjust exposure & white balance, and optionally clean up backdrops for prints or CVs.",
+      },
+      {
+        title: "10 UK & Global ID Photo Standards",
+        description:
+          "Covers UK Passport Digital (HMPO), UK Visa/eVisa/ETA (UKVI), UK 35×45mm Print, DVLA Driving Licence, Schengen/EU, US 2×2\", India e-Visa/OCI, Canada, Australia, and CV/Badges.",
+      },
+      {
+        title: "Digital JPEG, 6×4\" & A4 Print Sheets",
+        description:
+          "Export digital upload JPEGs, single 300+ DPI prints, or tiled 6×4\" lab sheets and A4 home print sheets with crop marks — 100% on-device with zero cloud uploads and no ads.",
+      },
+    ],
+    previews: [
+      {
+        title: "9-Point Compliance Check",
+        subtitle: "Instant scoring for lighting, shadows, focus & size",
+        badge: "Validator",
+      },
+      {
+        title: "Biometric Guides",
+        subtitle: "Draggable crown & chin handles in exact mm",
+        badge: "Biometric",
+      },
+      {
+        title: "Photo Maker Studio",
+        subtitle: "Auto-frame, tilt straighten & subtle lighting controls",
+        badge: "Studio",
+      },
+      {
+        title: "Digital, 6×4\" & A4 Sheets",
+        subtitle: "300 DPI print sheets & authority-ready JPEGs",
+        badge: "Export",
+      },
+    ],
+    disclaimer:
+      "UK ID & Passport Photo Checker is an independent utility app and is NOT affiliated with, endorsed by, or connected to GOV.UK, HM Passport Office (HMPO), UK Visas and Immigration (UKVI), DVLA, or any government agency. This app does not generate official HMPO Digital Photo Codes. Technical guidance is based on publicly available official standards (gov.uk/photos-for-passports and gov.uk/visa-photo-rules). Final acceptance of any photo always rests with the issuing government authority.",
+    faq: [
+      {
+        question: "Are my passport or ID photos uploaded to a cloud server?",
+        answer:
+          "No. All photo validation, biometric framing, cropping, and print-sheet generation happen 100% locally on your Android device — no internet access or account is required.",
+      },
+      {
+        question: "Does this app generate official UK HMPO Digital Photo Codes?",
+        answer:
+          "No. It is an independent utility app that helps you check and prepare compliant digital JPEGs and printable 6×4\" / A4 sheets based on publicly available guidelines.",
+      },
+      {
+        question: "Which countries and document types are supported?",
+        answer:
+          "It includes 10 presets: UK Passport Digital, UK Visa/eVisa/ETA, UK 35×45mm Print, UK Driving Licence/Blue Badge, Schengen/EU, US 2×2\", India e-Visa/OCI, Canada 50×70mm, Australia 35×45mm, and Corporate/CV.",
       },
     ],
   },
