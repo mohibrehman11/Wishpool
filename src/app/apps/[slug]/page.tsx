@@ -286,7 +286,7 @@ export default async function AppDetailPage({
                 </a>
               )}
               <Link
-                href="/privacy"
+                href={app.privacyPolicyUrl ?? "/privacy"}
                 className="inline-flex items-center gap-2 text-sm font-medium text-slate-700 hover:text-slate-900"
               >
                 <ShieldCheck className="h-4 w-4 text-slate-400" />

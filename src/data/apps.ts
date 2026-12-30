@@ -61,6 +61,7 @@ export interface AppProduct {
   };
   websiteUrl?: string;
   facebookUrl?: string;
+  privacyPolicyUrl?: string;
   highlights: {
     label: string;
     value: string;
@@ -428,6 +429,7 @@ export const apps: AppProduct[] = [
     },
     websiteUrl: "https://driving-theory-test.pages.dev/",
     facebookUrl: "https://www.facebook.com/ukdrivingtheorypractice",
+    privacyPolicyUrl: "/apps/driving-theory-test-practise/privacy",
     highlights: [
       { label: "Mock Exams", value: "Included" },
       { label: "Hazard Clips", value: "Included" },
