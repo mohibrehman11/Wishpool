@@ -60,6 +60,7 @@ export interface AppProduct {
     ios: AppPlatformLink;
   };
   websiteUrl?: string;
+  facebookUrl?: string;
   highlights: {
     label: string;
     value: string;
@@ -426,6 +427,7 @@ export const apps: AppProduct[] = [
       },
     },
     websiteUrl: "https://driving-theory-test.pages.dev/",
+    facebookUrl: "https://www.facebook.com/ukdrivingtheorypractice",
     highlights: [
       { label: "Mock Exams", value: "Included" },
       { label: "Hazard Clips", value: "Included" },
