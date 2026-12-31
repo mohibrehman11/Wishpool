@@ -25,6 +25,10 @@ export async function generateMetadata({
     return { title: "App Not Found" };
   }
 
+  const ogImage = app.iconImage
+    ? `${siteConfig.url}${app.iconImage}`
+    : undefined;
+
   return {
     title: app.name,
     description: app.shortDescription,
@@ -32,6 +36,13 @@ export async function generateMetadata({
       title: `${app.name} — ${siteConfig.name}`,
       description: app.shortDescription,
       type: "website",
+      ...(ogImage ? { images: [{ url: ogImage, alt: app.name }] } : {}),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${app.name} — ${siteConfig.name}`,
+      description: app.shortDescription,
+      ...(ogImage ? { images: [ogImage] } : {}),
     },
   };
 }
